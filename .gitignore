@@ -1,0 +1,12 @@
+node_modules/
+.env
+keys.txt
+.DS_Store
+.claude/
+
+# Copied chapters of copyrighted novels stay local; only the public-domain sample is published.
+demo/*/opening.txt
+demo/*/middle.txt
+demo/*/late.txt
+!demo/carmilla/*.txt
+demo.zip

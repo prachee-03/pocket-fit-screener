@@ -1,0 +1,26 @@
+{
+  "name": "pocket-fit-agent",
+  "version": "1.0.0",
+  "description": "AI agent that screens romantasy web novels for Pocket FM long-form audio fit",
+  "main": "server.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "check-gemini": "node --env-file-if-exists=.env scripts/check-gemini.js",
+    "part1-doc": "node scripts/build-part1.js",
+    "form-details": "node scripts/build-form-details.js",
+    "screen-batch": "node --env-file-if-exists=.env scripts/screen-batch.js",
+    "test": "node --test test/*.test.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.133.0",
+    "@google/genai": "^2.28.0",
+    "express": "^5.3.0",
+    "zod": "^4.6.6"
+  }
+}

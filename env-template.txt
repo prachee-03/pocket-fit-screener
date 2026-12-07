@@ -1,0 +1,13 @@
+# Copy this file to a new file named .env (in this same folder) and fill in a key.
+# Gemini is free; Claude is paid. Add at least one.
+
+# FREE: get a key (no card needed) at https://aistudio.google.com/apikey
+GEMINI_API_KEY=
+
+# The one model used for every call (must start with gemini- or claude-; lite models are refused).
+# There is no fallback: if it fails or is overloaded, the run stops and you retry.
+# Default: gemini-flash-latest if GEMINI_API_KEY is set, otherwise claude-opus-5-5.
+# MODEL=
+
+# PAID (optional): https://console.anthropic.com
+ANTHROPIC_API_KEY=
