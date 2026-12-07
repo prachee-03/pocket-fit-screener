@@ -1,0 +1,293 @@
+{
+  "id": "1791813952133-dragon-s-misplaced-mate",
+  "createdAt": "2026-10-12T14:05:52.133Z",
+  "provider": "Gemini (free tier)",
+  "model": "gemini-3.8-flash",
+  "durationSec": 454,
+  "input": {
+    "title": "Dragon's Misplaced Mate",
+    "platform": "GoodNovel — https://www.goodnovel.com/book/Dragon-s-Misplaced-Mate_31000029371 (by Pravs_3618, 340.5K views, rated 9.3)",
+    "genre": "Dragon king, fae realm, mistaken identity bride, kidnapped heroine, possessive",
+    "totalChapters": "201 (completed)",
+    "synopsis": "Blaze, the black dragon, rules the dark realm, the largest and least known realm of Fairy. Isabella, a human girl, is kidnapped from her home to take the place of her look-alike Arabella, whose father forced her into the bridal run, where dragons claim their brides. Disoriented in a strange world, Isabella is claimed by Blaze, who never takes part in the runs. Will he discover she isn't who he thinks? Can she ever go home, and why do her palms sometimes glow?",
+    "middleLabel": "",
+    "endingLabel": "",
+    "sectionsProvided": [
+      "opening"
+    ],
+    "wordCounts": {
+      "opening": 7181,
+      "middle": 0,
+      "ending": 0
+    }
+  },
+  "weightedScore": 47.5,
+  "decision": "KILL",
+  "failedGates": [
+    "Can't last: story engine won't sustain 100+ hours"
+  ],
+  "scores": {
+    "opening_promise": {
+      "score": 6,
+      "rationale": "The premise establishes a clear high-concept romantasy scenario: an abducted human girl is thrown into a fae bridal run to replace a look-alike, only to be claimed by the reclusive Dragon King. However, the emotional grounding is cluttered by multiple competing subplots introduced simultaneously—an abusive fiancé in the human world, lesbian fae lovers executing a body swap, and magical amnesia. The fantasy promise lands by chapter 3, but the storytelling is messy and mechanics-heavy.",
+      "evidence": [
+        {
+          "quote": "With just a flick of his hands, her surroundings disappeared and she found herself in a forest, along with him.",
+          "chapter": "Chapter 1",
+          "verified": true
+        },
+        {
+          "quote": "Little did he know, his fate has something planned for him today, and his mate is being kidnapped from the human world into the fairy, to replace the tense Arabella.",
+          "chapter": "Chapter 2",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "hook_density": {
+      "score": 6,
+      "rationale": "Nearly every chapter concludes on a functional narrative beat or cliffhanger, ranging from Blaze claiming Isabella to Isabella regaining her memories and later hearing Blaze's voice in the woods. However, the stakes oscillate erratically from life-and-death kidnapping and virginity-taking to low-stakes domestic sitcom antics like herbal flatulence pranks. The forward pull is present, but lacks steady tonal escalation.",
+      "evidence": [
+        {
+          "quote": "'I have a mate to seach for' he thought with determination.",
+          "chapter": "Chapter 5",
+          "verified": true
+        },
+        {
+          "quote": "'Oh no. It's him. The stranger I lost my virginity to. Damn, if he finds me, then how can I face him?' Bella thought, her face flamming red.",
+          "chapter": "Chapter 7",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "early_arc_shape": {
+      "score": 5,
+      "rationale": "The first five chapters move at breakneck speed, exhausting the initial abduction, mating ceremony, and escape before chapter 6 even begins. Chapter 7 then introduces an unearned four-week time skip that abruptly shifts the genre into a domestic suitor-sabotage comedy before reconnecting with Blaze. The escalation is uneven, burning through climax-level physical intimacy far too quickly and sagging into domestic filler.",
+      "evidence": [
+        {
+          "quote": "'She is the one. She is mine' he decided, as she made herself safely inside his heart.",
+          "chapter": "Chapter 3",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "engine_durability": {
+      "score": 3,
+      "rationale": "At only 201 completed chapters totaling roughly 23 hours of narration, the source material falls drastically short of Pocket FM's 100-200+ hour model. The core dramatic engine—hiding Isabella's identity while living as Arabella near the palace—is a localized cat-and-mouse game that naturally exhausts itself once Blaze and Isabella interact regularly. Because middle chapters were not provided, this rating is inferred from the completed chapter count, synopsis, and opening architecture.",
+      "evidence": [
+        {
+          "quote": "'You are not here to stay. As soon as Ari returns, you need to go back to your life. So don't get too attached with anyone' she thought.",
+          "chapter": "Chapter 7",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "end_motivation": {
+      "score": 4,
+      "rationale": "The narrative sets up open threads including Isabella's glowing palms, her comatose father held by Cameron Davis in the human world, and the truth of her fairy identity. However, these feel like standard secondary checklist items rather than an escalating, high-stakes mystery that could compel paying listeners across hundreds of episodes. Because late chapters were not provided, confidence is low.",
+      "evidence": [
+        {
+          "quote": "He even beat up her father, until he had to be admitted to a hospital and now he is in a coma. To save their lives, she agreed to marry him.",
+          "chapter": "Chapter 1",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "romance_tension": {
+      "score": 5,
+      "rationale": "The story eliminates slow-burn longing immediately by having the leads consummate their bond in chapter 4 under a magical moon haze. While this creates a subsequent cat-and-mouse dynamic of hidden identity, the physical intimacy precedes any emotional connection or genuine dialogue. The dubious consent created by magical coercion also weakens the romantic chemistry for modern audiences.",
+      "evidence": [
+        {
+          "quote": "He knows it's the moon that is making her compliant. But he is not complaining. He decided that she belongs to him, so she belongs to him.",
+          "chapter": "Chapter 4",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "audio_adaptability": {
+      "score": 4,
+      "rationale": "The prose contains significant technical flaws that would burden an audio adaptation, including jarring point-of-view slips like a first-person reference in chapter 2 that abruptly reverts to third person. Chapter 6 opens with a literal architectural floor plan that will sound robotic in audio narration. Extensive script restructuring and line editing would be required to create natural voice dialogue and smooth scene transitions.",
+      "evidence": [
+        {
+          "quote": "Arabella's parents house is a modest 3 storey house, with 4 bed rooms and 5 bathrooms. It's has a garden in front of the house on the right side.",
+          "chapter": "Chapter 6",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "us_market_fit": {
+      "score": 5,
+      "rationale": "Dragon shifters, fated bridal runs, and mistaken-identity tropes are highly popular within the US romantasy market. However, the raw text exhibits frequent non-standard English phrasing, spelling errors, and abrupt tonal shifts. Additionally, the hero consciously taking advantage of magical compliance during virginity consummation presents sensitivity and platform policy risks that require careful rewriting.",
+      "evidence": [
+        {
+          "quote": "He knows it's the moon that is making her compliant. But he is not complaining. He decided that she belongs to him, so she belongs to him.",
+          "chapter": "Chapter 4",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    }
+  },
+  "hookMetrics": {
+    "chaptersLogged": 7,
+    "strongHookEndings": 7,
+    "averageHookStrength": 2.29
+  },
+  "lengthEstimate": {
+    "totalChapters": 201,
+    "avgWordsPerChapter": 1026,
+    "estimatedTotalWords": 206226,
+    "estimatedAudioHours": 22.9
+  },
+  "quoteCheck": {
+    "total": 10,
+    "verified": 10
+  },
+  "judge": {
+    "opening_promise_statement": "Kidnapped into the fairy realm to replace her look-alike in a dragon mating run, an ordinary human girl is claimed by the feared Dragon King—and must hide her true identity while resisting the mate bond.",
+    "central_engine": "Will Dragon King Blaze discover that his vanished runaway bride is living as the jeweler's daughter Arabella right under his nose before she returns to save her family in the human world?",
+    "strengths": [
+      "High-performing romantasy commercial tropes including dragon king, bridal run, fated mates, and mistaken-identity bride.",
+      "Immediate hook structure where almost every chapter ends on a cliffhanger, secret, or romantic confrontation.",
+      "Built-in dramatic irony where the hero is hunting the entire realm for the mate who is hiding in plain sight."
+    ],
+    "risks": [
+      "Source material length of 201 chapters (~23 hours) is severely inadequate for a 100-200+ hour audio catalog.",
+      "Premature consummation in chapter 4 destroys slow-burn sexual tension early, forcing the story into domestic filler by chapter 7.",
+      "Tonal whiplash alternating between serious kidnapping/coercion themes and broad slapstick comedy like suitor flatulence jokes.",
+      "Consent dynamics in chapter 4 where the male lead acknowledges the magical moon is making the heroine compliant."
+    ],
+    "red_flags": [
+      "Dubious consent during chapter 4 consummation ('He knows it's the moon that is making her compliant. But he is not complaining.').",
+      "Extreme prose defects including point-of-view errors, persistent misspellings, and dry floor-plan exposition requiring a total script overhaul."
+    ],
+    "one_line_pitch": "Substituted into a dragon mating run to save a look-alike, an innocent human girl is claimed by the lethal Dragon King—only to flee his bed and hide as a noble lady in his court.",
+    "one_line_kill_reason": "Total source length is only ~23 hours (201 chapters), completely failing Pocket FM's 100-200+ hour engine requirements while burning its primary romantic tension in chapter 4.",
+    "decision_explanation": "Pass on acquisition. While the core tropes (dragon king, mistaken bride, fated mate run) align well with US audio demographics, the novel's total length of 201 chapters yields only around 23 hours of audio—far below the 100-200 hour requirement for serialized microtransaction monetization. Furthermore, the narrative engine burns through its primary consummation beat in chapter 4 under questionable consent mechanics, immediately deflating into repetitive domestic filler by chapter 7. Adapting this would require writing over 80% original content and rewriting the rough prose from scratch, which is not economically viable.",
+    "human_check_questions": [
+      "Does the middle arc introduce major secondary realm wars or multi-kingdom conflicts to sustain length beyond chapter 50, or does it stay confined to domestic suitor pranks?",
+      "How does the narrative resolve the chapter 4 Blue Moon consent issue, and does Isabella hold Blaze accountable once she recovers her human memories?",
+      "Does the completed manuscript at chapter 201 reach an actual conclusion, or was it prematurely ended/abandoned by the author?"
+    ]
+  },
+  "readerLogs": {
+    "opening": {
+      "chapters": [
+        {
+          "chapter": "Chapter 1",
+          "summary": "Coerced into marrying the abusive dragon Cameron Davis, Isabella is abruptly abducted by a fae and buried in forest mud to take Arabella's place in a dragon bridal run.",
+          "open_question": "Will a dragon find Isabella buried in the mud during the bridal run?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "To any one who is passing by, she would look like a pile of black mud, not a person.",
+          "romance_beat": "Anti-romance setup; escaping forced marriage to an abusive dragon only to be dumped into a dragon mating forest.",
+          "audio_concerns": "Disorienting jumps in narrative focus—from Isabella weeping at her vanity table, to extensive backstory, to sudden fae abduction and dialogue between Aurora and Yeshua without smooth transitions.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 2",
+          "summary": "King Blaze Black refuses to choose a bride at the annual run until he meets someone who touches his heart, completely unaware an abducted human look-alike has replaced Arabella.",
+          "open_question": "Will the Blue Moon force Blaze to claim Isabella once she enters the forest?",
+          "ending_type": "revelation",
+          "end_hook_strength": 2,
+          "ending_quote": "Little did he know, his fate has something planned for him today, and his mate is being kidnapped from the human world into the fairy, to replace the tense Arabella.",
+          "romance_beat": "Hero sets his impossible romantic standard (must touch his heart instantly), establishing fated mate expectations.",
+          "audio_concerns": "Jarring first-person slip at the start ('my brother Brandon advised') that immediately reverts to third-person omniscient narration, which can confuse voice casting.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 3",
+          "summary": "Compelled by an inexplicable internal urge during the Blue Moon run, Blaze flies to a secluded waterfall and becomes instantly obsessed upon seeing a bathing, amnesiac Isabella.",
+          "open_question": "What will happen when Blaze confronts the naked Isabella in the lake?",
+          "ending_type": "romantic_spike",
+          "end_hook_strength": 3,
+          "ending_quote": "'She is the one. She is mine' he decided, as she made herself safely inside his heart.",
+          "romance_beat": "Instant mate recognition; primal possessiveness triggered on sight.",
+          "audio_concerns": "Rapid head-hopping between Blaze's predatory observation and Isabella's foggy amnesiac wandering.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 4",
+          "summary": "Blaze corners Isabella in a cave behind the waterfall, where mutual arousal and the influence of the Blue Moon culminate in him taking her virginity.",
+          "open_question": "How will Isabella react once the influence of the Blue Moon clears in the morning?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 2,
+          "ending_quote": "Isabella cried with pain, but he soothed her softly with kisses and soft words.",
+          "romance_beat": "Erotic claiming and virginity consummation under magical influence.",
+          "audio_concerns": "Consent dynamics are murky due to the magical moon haze compelling Isabella, requiring careful narrator tone so it does not sound entirely non-consensual.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 5",
+          "summary": "Isabella awakens in pain and wanders to the lake, where Aurora magically teleports her to Arabella's home just before Blaze returns to find his mate gone, prompting him to vow a kingdom-wide search.",
+          "open_question": "How long can Isabella evade the Dragon King now that he is hunting for his vanished mate?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "'I have a mate to seach for' he thought with determination.",
+          "romance_beat": "Hero discovers his claimed bride has fled and vows relentless pursuit to win her heart.",
+          "audio_concerns": "Multiple fast-paced location switches between the cave, the shore, Arabella and Aurora hiding behind boulders, and Blaze's aerial movements.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 6",
+          "summary": "Deposited at Arabella's family home, Isabella is identified as an abducted human by Arabella's mother and grandmother, who use magic to restore her lost human memories.",
+          "open_question": "How will Isabella, Elvina, and Doris keep the deception going without Arabella's father discovering the swap?",
+          "ending_type": "revelation",
+          "end_hook_strength": 2,
+          "ending_quote": "Doris placed her palm over Isabella's forehead. Isabella felt like she is being given an electric shock. And then, she started remembering everything from her disasterous wedding to her parents and her life in the human world.",
+          "romance_beat": "None; focus shifts to domestic deception and memory recovery.",
+          "audio_concerns": "The opening paragraph reads like an architectural floor plan listing bedrooms and staircases, which will sound flat and tedious in audio.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 7",
+          "summary": "After four weeks of posing as Arabella and sabotaging suitors with herbal pranks, Isabella goes into the woods to harvest tea and panics when she overhears the unmistakable voice of the dragon who claimed her.",
+          "open_question": "Will Blaze catch Isabella gathering tea leaves and discover she is masquerading as Arabella?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "'Oh no. It's him. The stranger I lost my virginity to. Damn, if he finds me, then how can I face him?' Bella thought, her face flamming red.",
+          "romance_beat": "Physical yearning and involuntary arousal reignited purely by hearing the hero's voice.",
+          "audio_concerns": "Abrupt, unannounced four-week time skip right at the start of the chapter, followed by a sudden tonal shift into broad comedic slapstick involving flatulence.",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Will Blaze discover that his missing mate is living as Arabella right under his nose before she finds a way back to the human world?",
+      "open_threads": [
+        "Blaze's active hunt for the bride who vanished after the Blue Moon run.",
+        "Isabella's comatose father and mother remaining hostage under Cameron Davis in the human world.",
+        "Arabella and Aurora hiding in the human world with Yeshua's help while Yeshua searches for Uncle Dhari.",
+        "Scott's relentless campaign to marry off his daughter to an elite fairy noble.",
+        "Isabella's lack of awareness that the stranger who claimed her is King Blaze Black."
+      ],
+      "pacing_notes": "The opening rushes through major plot mechanics—forced marriage, fae kidnapping, amnesia, fated-mate consummation, and rescue—in just five chapters before grinding to a halt with an unannounced four-week time jump in Chapter 7. Chapters 1–5 deliver high serial urgency, but Chapter 6 and Chapter 7 introduce tonal whiplash, alternating between serious kidnapping/mating stakes and lighthearted domestic suitor-pranking."
+    }
+  },
+  "usage": [
+    {
+      "step": "reader:opening",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 9825,
+      "output_tokens": 1705
+    },
+    {
+      "step": "judge",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 13329,
+      "output_tokens": 2280
+    }
+  ]
+}

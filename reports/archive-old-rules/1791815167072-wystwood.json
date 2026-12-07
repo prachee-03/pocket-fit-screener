@@ -1,0 +1,455 @@
+{
+  "id": "1791815167072-wystwood",
+  "createdAt": "2026-10-12T14:26:07.073Z",
+  "provider": "Gemini (free tier)",
+  "model": "gemini-3-flash-preview",
+  "durationSec": 209,
+  "input": {
+    "title": "Wystwood",
+    "platform": "Wattpad — https://www.wattpad.com/story/95462414-wystwood (by kaonnette, ~0.5M reads; Wattpad Picks: Editors' Choice)",
+    "genre": "Fae, faerie bargain, portal fantasy, hate to love, slow burn, mystery",
+    "totalChapters": "92 chapters + prologue (completed)",
+    "synopsis": "Many moons ago, a young woman struck a deal with the fae to save her lover's life. Years later, Adalyn is called upon to repay the debt and tumbles into a realm entirely apart from her own. Lost in a sinister fae city, she must learn to survive in a place where fates can be foretold, names are kept secret, and bandits can steal the beating heart from her chest.",
+    "middleLabel": "Chapters 45–48",
+    "endingLabel": "Chapters 89–92",
+    "sectionsProvided": [
+      "opening",
+      "middle",
+      "ending"
+    ],
+    "wordCounts": {
+      "opening": 13046,
+      "middle": 7107,
+      "ending": 6585
+    }
+  },
+  "weightedScore": 73.5,
+  "decision": "KILL",
+  "failedGates": [
+    "Can't last: story engine won't sustain 100+ hours"
+  ],
+  "scores": {
+    "opening_promise": {
+      "score": 9,
+      "rationale": "The promise is established immediately in the prologue and reinforced by Chapter 4: Ada must pay a 'life for a life' debt to the fae by retrieving the name of the 'Saltsworn.' The stakes are personal, magical, and clearly defined.",
+      "evidence": [
+        {
+          "quote": "Your instructions are stated thusly; retrieve the name of the Saltsworn.",
+          "chapter": "Chapter 4",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "hook_density": {
+      "score": 8,
+      "rationale": "The first ten chapters are packed with high-stakes reversals and cliffhangers, including the literal fall into the fae realm, a life-threatening encounter with a masked man, and a cryptic prophecy from a blind beggar.",
+      "evidence": [
+        {
+          "quote": "A gasp left her mouth as the stars grew smaller and then flickered out completely, succumbing to the darkness in much the same way Ada did as she tumbled into the Wishing Well.",
+          "chapter": "Chapter 4",
+          "verified": true
+        },
+        {
+          "quote": "He moved closer still, his lips almost tracing the shell of her ear with a breath that shivered across her skin in glacial threads. 'You never know who might be waiting for you.'",
+          "chapter": "Chapter 5",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "early_arc_shape": {
+      "score": 8,
+      "rationale": "The opening chapters follow a classic and effective portal fantasy arc: the discovery of the magical debt, the crossing of the threshold, and the immediate introduction of the primary antagonist/love interest and the 'Special World' of Wysthaven.",
+      "evidence": [
+        {
+          "quote": "The fae did exist, and Ada was trapped within their world.",
+          "chapter": "Chapter 7",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "engine_durability": {
+      "score": 3,
+      "rationale": "The primary risk is the source length. At roughly 130k words, the story provides only ~14 hours of audio, whereas Pocket FM requires 100-200 hours. The central mystery (the Saltsworn) is a 'closed' quest that resolves by the end of the provided text, lacking the sprawling political or multi-generational conflict needed for 1,000+ episodes.",
+      "evidence": [
+        {
+          "quote": "I truly intend to scour the worlds this time, doubtless it will be a much shorter period before we are reunited.",
+          "chapter": "Chapter 89",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "end_motivation": {
+      "score": 7,
+      "rationale": "The ending provides a strong emotional payoff and a bittersweet separation that leaves the door open for a sequel, but the main plot threads regarding the city's liberation and Ada's return home are fully resolved.",
+      "evidence": [
+        {
+          "quote": "She lifted the locket from her neck, rested her head against the door, and breathed in the scent of home. Then, she knocked.",
+          "chapter": "Chapter 92",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "romance_tension": {
+      "score": 9,
+      "rationale": "The chemistry between Ada and Raeph is excellent, utilizing the 'enemies-to-lovers' trope with high physical and emotional tension. Their interactions transition from predatory threats to vulnerable healing and eventual deep devotion.",
+      "evidence": [
+        {
+          "quote": "He was devouring her, as if there were words he sought to prise from her mouth before the letters could come together.",
+          "chapter": "Chapter 89",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "audio_adaptability": {
+      "score": 9,
+      "rationale": "The prose is highly sensory and atmospheric, with recurring motifs like the 'silver bells' and the 'Wishing Well' that would translate perfectly into a rich soundscape. The dialogue is sharp and the cast is manageable.",
+      "evidence": [
+        {
+          "quote": "the streets were strung with hundreds of silver bells. They rang out high above the cobblestones, swinging together like a flock of plated starlings.",
+          "chapter": "Chapter 9",
+          "verified": false
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": true
+    },
+    "us_market_fit": {
+      "score": 10,
+      "rationale": "This fits the 'Fae/Romantasy' trend perfectly, echoing popular US titles like 'A Court of Thorns and Roses' or 'The Cruel Prince.' The tropes—faerie bargains, secret names, and a dark, brooding love interest—are highly marketable.",
+      "evidence": [
+        {
+          "quote": "The fae may be known for their tricks, Adalyn Kavanagh, but I can assure you that this is not one of them.",
+          "chapter": "Chapter 4",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    }
+  },
+  "hookMetrics": {
+    "chaptersLogged": 10,
+    "strongHookEndings": 8,
+    "averageHookStrength": 2
+  },
+  "lengthEstimate": {
+    "totalChapters": 92,
+    "avgWordsPerChapter": 1407,
+    "estimatedTotalWords": 129444,
+    "estimatedAudioHours": 14.4
+  },
+  "quoteCheck": {
+    "total": 9,
+    "verified": 8
+  },
+  "judge": {
+    "opening_promise_statement": "A young woman must survive a sinister fae city and uncover a secret name to pay a magical family debt and return to the human world.",
+    "central_engine": "The mystery of the 'Saltsworn' identity and the slow-burn romance between Ada and her fae captor/protector, Raeph, which sustains the narrative for the duration of the quest.",
+    "strengths": [
+      "Exceptional atmospheric world-building that is highly suitable for audio sound design.",
+      "Strong 'enemies-to-lovers' romantic tension with high emotional stakes.",
+      "Clear, compelling opening promise that lands within the first four chapters.",
+      "High-quality prose that fits the current US Romantasy market trends."
+    ],
+    "risks": [
+      "The source material is significantly too short for the 100-200 hour Pocket FM model.",
+      "The central mystery is a 'closed' arc that resolves, making it difficult to extend to 1,000 episodes without massive expansion.",
+      "The ending is a definitive return home, which may frustrate listeners looking for a long-term 'happily ever after' in the fae realm."
+    ],
+    "red_flags": [],
+    "one_line_pitch": "To save her grandmother, Ada must enter a city of shadows and steal a secret name from a fae warrior who wants her heart—literally.",
+    "one_line_kill_reason": "The story is too short (approx. 15 hours) and its central mystery resolves too cleanly to sustain a 1,000-episode audio series.",
+    "decision_explanation": "Wystwood is a high-quality Romantasy with excellent craft, atmosphere, and romantic tension that perfectly aligns with US audience tastes. However, from a business perspective, it fails the 'engine durability' test for Pocket FM's specific long-form model; the 129k word count is roughly 1/10th of what is needed for a 200-hour show. I would recommend this for acquisition only if the content team is prepared to commission a massive expansion of the middle chapters (e.g., adding political subplots in Wysthaven or additional trials) to reach the required episode count.",
+    "human_check_questions": [
+      "Can the author or a writing team expand the 'Saltsworn' mystery into a multi-arc conflict?",
+      "Are there enough secondary characters (like the Stone Circle members) to support 500+ episodes of B-plots?",
+      "Does the author have a sequel or additional lore that could extend the 'scour the worlds' hook at the end?"
+    ]
+  },
+  "readerLogs": {
+    "opening": {
+      "chapters": [
+        {
+          "chapter": "Prologue",
+          "summary": "Rosamund Kavanagh makes a deal with the fae at a wishing well to save her dying husband, accepting a debt and the price of 'a life for a life.'",
+          "open_question": "What is the 'steep price' Rosamund will eventually have to pay for her husband's life?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 2,
+          "ending_quote": "Then, in the drowsy sunlight of daybreak and with one hand still sketching a soft caress to her unborn, Rosamund Kavanagh closed her eyes to make a wish.",
+          "romance_beat": "Sacrificial love: Rosamund gives up her most precious memento of her husband to save him.",
+          "audio_concerns": "The 'hundred different voices' singing from the well will require complex layering and reverb effects.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 1: Blessed be this equinox",
+          "summary": "Years later, Ada receives her grandmother Rosamund's old velvet cloak during Equinox celebrations but worries about the old woman's recent reclusive and strange behavior.",
+          "open_question": "Why was Rosamund visiting the faerie hill alone, and what is the 'cold terror' Ada feels?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 1,
+          "ending_quote": "The air had already started to warm with the turn of spring, yet a cold terror clung to her chest with an intensity she could not bring herself to fathom.",
+          "romance_beat": "None.",
+          "audio_concerns": "The jangling silver bells and singing bluebirds in the kitchen need to be balanced against the dialogue.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 2: Lamb's blood and clovers",
+          "summary": "Rosamund recounts the story of her faerie wish to the family, warning Ada that magic cannot disrupt the world's balance for long without a price.",
+          "open_question": "What does Rosamund mean by 'preserving them in manners you may never have previously considered'?",
+          "ending_type": "revelation",
+          "end_hook_strength": 2,
+          "ending_quote": "Rosamund did not reply for many moments, and Ada wondered whether she had fallen asleep to the lull of evening reticence. 'I have not placed my faith in faeries for many years.'",
+          "romance_beat": "Rosamund's nostalgic description of her wedding and her husband's gift of the locket.",
+          "audio_concerns": "The transition from the noisy children to the 'bewitched' silence of the room needs careful atmospheric handling.",
+          "ending_quote_verified": false
+        },
+        {
+          "chapter": "Chapter 3: A town of moonlight",
+          "summary": "After a fight with her sisters about magic and their grandmother's sanity, Ada flees the house and heads toward the forbidden Wystwood.",
+          "open_question": "Will Ada encounter the magic she just claimed doesn't exist?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "A skylark carried the breeze in its wings as it spun circles above the tree line and watched the form of Adalyn Kavanagh vanish into the darkness.",
+          "romance_beat": "None.",
+          "audio_concerns": "The 'faraway tune' that rises like an ocean needs to sound distinct from the town's normal festivities.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 4: Down the wishing well",
+          "summary": "Ada accidentally triggers her grandmother's debt at the Wishing Well and is pulled into the fae realm after being tasked to find the 'Saltsworn.'",
+          "open_question": "What is the Saltsworn, and will Ada survive the fall into the well?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "A gasp left her mouth as the stars grew smaller and then flickered out completely, succumbing to the darkness in much the same way Ada did as she tumbled into the Wishing Well.",
+          "romance_beat": "None.",
+          "audio_concerns": "The 'hollow voices' calling Ada's name should sound omnidirectional and unsettling.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 5: One mile to Wysthaven",
+          "summary": "Ada wakes in a distorted version of Wystwood and is immediately accosted by a masked man with unnaturally long fingers.",
+          "open_question": "Who is this man, and what does he want with Ada?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "He moved closer still, his lips almost tracing the shell of her ear with a breath that shivered across her skin in glacial threads. 'You never know who might be waiting for you.'",
+          "romance_beat": "Dark attraction/threat: The man's physical proximity and 'glacial' breath create a high-tension, predatory romantic spark.",
+          "audio_concerns": "The description of the man's 'too many bones' in his fingers is a visual horror that needs to be conveyed through Ada's panicked reaction.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 6: Carve out your heart",
+          "summary": "The masked man threatens to carve out Ada's heart with an ebony dagger, but she manages to steal the weapon and escape into the forest.",
+          "open_question": "Why did the man look at Ada with 'mirrored horror' before she escaped?",
+          "ending_type": "reversal",
+          "end_hook_strength": 2,
+          "ending_quote": "The air rushed past her ears as her heart beat in time with the words chanting in her mind. They came in the voice of her grandmother, the elderly woman almost drowning out the terror as she told her to keep running.",
+          "romance_beat": "The man's intimate threat of 'carving the heart from your chest' is framed with dark, romanticized language ('like a lover's kiss upon their death bed').",
+          "audio_concerns": "The sound of the 'ebony' dagger (wood on skin) should sound different from a metallic blade.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 7: Bones of an archway",
+          "summary": "Ada passes through a magical bone archway and realizes she is truly trapped in the fae world, finding strange comfort in the stolen ebony dagger.",
+          "open_question": "How will Ada find her way home from a world where even the colors are different?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 1,
+          "ending_quote": "The fae did exist, and Ada was trapped within their world.",
+          "romance_beat": "None.",
+          "audio_concerns": "The shift in 'color' and 'reality' after the archway needs to be represented by a change in the ambient background noise (e.g., different bird calls).",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 8: The tapestry of days",
+          "summary": "Ada reaches the city of Wysthaven and encounters a blind beggar woman who demands a touch to tell her fortune.",
+          "open_question": "What will the eyeless woman see in Ada's future?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "Coarse fingertips ran across her palm, and by the time that violent shudders began to rack through the elderly woman's body, it was too late to pull away.",
+          "romance_beat": "None.",
+          "audio_concerns": "The 'stagnant' sound of the green canals and the 'grating' voice of the beggar.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 9: Beggar of blind sight",
+          "summary": "The beggar delivers a cryptic prophecy about 'iron and salt and agony' before Ada flees into the bustling, bell-filled marketplace of Wysthaven.",
+          "open_question": "Who is the 'one' Ada will bring agony to, and what is the 'Saltsworn'?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "It was only when Ada had walked half the cobblestone road that she heard it; a muffled cry for help echoing down a shadowed backstreet.",
+          "romance_beat": "None.",
+          "audio_concerns": "The 'hundreds of silver bells' ringing in the streets will be a constant, high-frequency background element.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 10: Hidden in the ivy",
+          "summary": "Ada uses her stolen dagger to rescue a young girl from a harasser and agrees to follow the child to find her father.",
+          "open_question": "Is the girl's father someone who can help Ada, or is she walking into another trap?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 2,
+          "ending_quote": "'C'mon,' she said, rubbing a wrist across her cheeks in a failed attempt to wipe her face clean. 'Let's go and find my papa.'",
+          "romance_beat": "None.",
+          "audio_concerns": "The 'clatter of metal' from the man's chains and his 'putrid breath' (conveyed through wet, heavy breathing).",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "How will Ada repay her grandmother's ancient debt to the fae and discover the identity of the 'Saltsworn' to find her way home?",
+      "open_threads": [
+        "The identity and motives of the masked man in the forest",
+        "The contents of the letter from Rosamund that the masked man stole",
+        "The meaning of the 'Saltsworn' name",
+        "The identity of the young girl's father in Wysthaven",
+        "The 'life for a life' price mentioned in the prologue"
+      ],
+      "pacing_notes": "The story has a very strong 'portal fantasy' hook, moving from a cozy but tense human setting to a high-stakes fae realm by Chapter 4. The pacing is brisk, with each chapter introducing a new threat or mystery (the masked man, the bone arch, the blind beggar). The introduction of the ebony dagger provides a sense of progression and agency for the protagonist early on."
+    },
+    "middle": {
+      "chapters": [
+        {
+          "chapter": "Chapter 45",
+          "summary": "Ada uses a magical calendula flower to heal Raeph's iron-dagger wound, and he reveals he traded the dagger to the seers years ago in a failed attempt to save his dying father.",
+          "open_question": "Will the seers' prophecy about the traveler bringing back magic come true, or will they face the seers again within the city walls?",
+          "ending_type": "revelation",
+          "end_hook_strength": 2,
+          "ending_quote": "If the seers truly were inside the city walls, then what was to await them on their return to Wysthaven?",
+          "romance_beat": "Ada tenderly cleans Raeph's wound and he shares a deeply personal, vulnerable story about his father's death.",
+          "audio_concerns": "The 'voice like the splintering of ice' for Raeph and the 'wicked certainty' of the seer's howl require specific vocal textures.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 46",
+          "summary": "After waking up in each other's arms, Ada and Raeph discover Wysthaven is on fire and must attempt a dangerous underwater entry into the city to avoid the Hounds.",
+          "open_question": "Can Ada overcome her paralyzing fear of drowning to make it through the underwater passage?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "Then, she jumped.",
+          "romance_beat": "The pair wakes up entwined for warmth; Raeph holds Ada's shoulders and uses her name for the first time to comfort her.",
+          "audio_concerns": "The sound design must shift from the quiet, pastoral hillside to the 'deafening' roar of the surging stream.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 47",
+          "summary": "Raeph protects Ada during a harrowing underwater swim through iron bars, only for them to surface and find the Bonneville pub engulfed in flames.",
+          "open_question": "Will Raeph survive his desperate attempt to rescue his friends from the burning building?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "Then, he leapt into the collapsing pub.",
+          "romance_beat": "Raeph holds Ada's body tightly against his own underwater, taking a physical blow from a steel bar to protect her.",
+          "audio_concerns": "Muffled underwater soundscapes followed by the 'infernal heat' and 'awful crackling' of a massive fire.",
+          "ending_quote_verified": false
+        },
+        {
+          "chapter": "Chapter 48",
+          "summary": "Ada finds Armestrong and Lark safe in the burning pub, but they reveal that Solen has been captured by the Hounds, prompting Ada to offer a new lead.",
+          "open_question": "Who is the contact Ada has in mind, and can they reach Solen before she is tortured or taken to the tower?",
+          "ending_type": "revelation",
+          "end_hook_strength": 3,
+          "ending_quote": "I know who might be able to find out where Solen is.",
+          "romance_beat": "Raeph's raw, emotional reaction to Solen's capture shows his deep capacity for love and loyalty to his 'family.'",
+          "audio_concerns": "The chaotic sound of a building collapsing, including shattering glass and falling bookcases, needs to be balanced with dialogue.",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Can Ada and Raeph rescue Solen from the Hounds while the city of Wysthaven burns around them?",
+      "open_threads": [
+        "The location of Ada's grandmother's letter",
+        "The identity of the Lady of Wysthaven",
+        "The seers' potential presence inside the city",
+        "The identity of Ada's secret contact who can find Solen"
+      ],
+      "pacing_notes": "The pacing accelerates significantly in this section. It moves from a slow, character-focused recovery in Chapter 45 to a high-stakes disaster scenario. The use of an 'underwater jump' cliffhanger followed immediately by a 'burning building' cliffhanger is excellent for listener retention."
+    },
+    "ending": {
+      "chapters": [
+        {
+          "chapter": "Chapter 89: The alcove and clock",
+          "summary": "Ada and Raeph share an intimate moment overlooking Wysthaven where they confess their love and discuss Ada's plan to use her grandmother's flower to return home.",
+          "open_question": "Will Ada actually be able to say the words to leave Raeph behind when the moment comes?",
+          "ending_type": "romantic_spike",
+          "end_hook_strength": 2,
+          "ending_quote": "Ada was unsure if she was laughing or crying, but found it didn't matter as her lips found Raeph's in the moonlight.",
+          "romance_beat": "A mutual confession of love and a deep, physical connection in the alcove as they face their impending separation.",
+          "audio_concerns": "The heavy breathing and 'ragged gasps' during the initial climb and kiss could sound overly sexual or distorted if not directed carefully for a general audience.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 90: Bells in the branches",
+          "summary": "Ada visits Diane's new home and has a heart-to-heart with Min, who reveals she will stay behind to study magic with the Stone Circle.",
+          "open_question": "Will Min be safe staying in the fae realm without Ada to protect her?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 1,
+          "ending_quote": "The wind blew stronger and Ada could hear the distant clamouring of the silver bells. 'It's a pact.'",
+          "romance_beat": "Raeph kisses Ada's knuckles and they maintain constant physical contact, showing their deepening bond even as they prepare for her departure.",
+          "audio_concerns": "The constant sound of 'silver bells' in the background needs to be distinct and melodic rather than a repetitive, annoying jingle.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 91: Valley of free folk",
+          "summary": "As Wysthaven begins to rebuild, Ada reveals Min's secret 'Saltsworn' nature to Armestrong before a final, bittersweet night of celebration with her friends.",
+          "open_question": "What will happen to Min now that Armestrong knows the truth about the salt ring on her head?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 2,
+          "ending_quote": "Ada trembled and looked up to see Raeph's eyes, deep and dark and endless in the moonlight, and she knew that the time had come for her to return home.",
+          "romance_beat": "Raeph braids Ada's hair and they share a final, desperate dance and kiss that signals the end of their time together.",
+          "audio_concerns": "The transition from the 'sweetest, most sorrowful' harp music to a 'wild spirit' dance song requires a very specific musical score to land the emotional shift.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 92: Knock on the door",
+          "summary": "Ada says a final goodbye to her friends at the Wishing Well and returns to the human world, where she reunites with her grandmother and sister.",
+          "open_question": "Will Raeph succeed in his vow to scour the worlds and find a way back to Ada?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "She lifted the locket from her neck, rested her head against the door, and breathed in the scent of home. Then, she knocked.",
+          "romance_beat": "A final morning of intimacy followed by a tragic separation where Raeph tries to catch Ada as she falls into the well.",
+          "audio_concerns": "The sound design for the 'shattering' glass flower and the 'gust of wind' that takes Ada needs to be high-impact to sell the magical transition.",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Can Ada find true happiness back in her own world after experiencing a life-changing love and adventure in the fae realm?",
+      "open_threads": [
+        "Raeph's promise to search the worlds to find Adalyn again",
+        "Min's future as a potentially Saltsworn child studying in the Stone Circle",
+        "The rebuilding of Wysthaven under a new council without a Lady",
+        "The fate of the iron dagger Ada threw into the well in the human world"
+      ],
+      "pacing_notes": "This section serves as a prolonged emotional resolution. While the 'long goodbye' (Chapters 90-91) slows the narrative momentum, it provides the high-stakes emotional payoff required for a serialized romance. The final chapter moves quickly, shifting from the magical realm to a grounded, sensory-focused return to the human world."
+    }
+  },
+  "usage": [
+    {
+      "step": "reader:opening",
+      "model": "gemini-3-flash-preview",
+      "input_tokens": 16696,
+      "output_tokens": 2449
+    },
+    {
+      "step": "reader:middle",
+      "model": "gemini-3-flash-preview",
+      "input_tokens": 9720,
+      "output_tokens": 988
+    },
+    {
+      "step": "reader:ending",
+      "model": "gemini-3-flash-preview",
+      "input_tokens": 8903,
+      "output_tokens": 1098
+    },
+    {
+      "step": "judge",
+      "model": "gemini-3-flash-preview",
+      "input_tokens": 40571,
+      "output_tokens": 1809
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "id": "1791819917229-the-war-god-alpha-s-arranged-bride",
+  "createdAt": "2026-10-12T15:45:17.229Z",
+  "provider": "Gemini (free tier)",
+  "model": "gemini-3.8-flash",
+  "durationSec": 71,
+  "input": {
+    "title": "The War God Alpha's Arranged Bride",
+    "platform": "GoodNovel — https://www.goodnovel.com/book/The-War-God-Alpha-s-Arranged-Bride_31000912394 (by Riley Above Story)",
+    "subgenre": "Werewolf, arranged marriage, substitute bride, hidden identity alpha, family betrayal",
+    "readCount": "203.8K views, rated 8.8",
+    "totalChapters": "323 (completed)",
+    "synopsis": "On the day Evelyn thought Liam would propose, he got down on one knee for her stepsister, Samantha. Then Evelyn learned her parents had already decided to sell one daughter to the infamous War God Alpha Alexander, rumored to be scarred and crippled after an accident, and it could not be their precious Samantha. But when the \"ugly and crippled\" Alpha revealed his true self, an impossibly handsome billionaire with no trace of injury, Samantha wanted Evelyn's place back. Yet Alexander made his decision clear: \"Evelyn is the only woman I will ever marry.\"",
+    "middleLabel": "",
+    "endingLabel": "",
+    "sectionsProvided": [
+      "opening"
+    ],
+    "wordCounts": {
+      "opening": 6847,
+      "middle": 0,
+      "ending": 0
+    }
+  },
+  "weightedScore": 73,
+  "decision": "HUMAN READ",
+  "decisionRule": 5,
+  "decisionReasons": [
+    "Score 73 in 60–74"
+  ],
+  "contentCheck": false,
+  "failedGates": [],
+  "warnings": [],
+  "lowConfidenceDims": [
+    "engine_durability",
+    "end_motivation"
+  ],
+  "estimatedSourceHours": 49.1,
+  "expansionNeededHours": 50.9,
+  "scores": {
+    "opening_promise": {
+      "score": 8,
+      "rationale": "The opening clearly promises an emotionally satisfying substitute-bride revenge fantasy where an abused, betrayed heroine is married off to a supposedly monstrous, crippled Alpha who turns out to be fiercely protective and impossibly handsome. The stakes land forcefully by Chapter 2 as her brother's life hangs in the balance.",
+      "evidence": [
+        {
+          "quote": "“There’s really no reason for you to continue mulling around the place since your father and I have already found you a better husband,” she commented.",
+          "chapter": "Chapter 1",
+          "verified": true
+        },
+        {
+          "quote": "If I married Alexander and accepted the King’s reward, they would take care of Edward. Simple as that.",
+          "chapter": "Chapter 2",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "hook_density": {
+      "score": 8,
+      "rationale": "Four of the five opening chapters end on major cliffhangers, reversals, or romantic spikes that demand the next episode. From the shock arranged marriage reveal to Alexander's brutal verbal threat and the impulsive altar kiss, the episode breaks are tailored for micro-transactions.",
+      "evidence": [
+        {
+          "quote": "“Is that all?” he asked casually. “For someone with such a loose tongue, I think you deserve to have it removed.”",
+          "chapter": "Chapter 4",
+          "verified": true
+        },
+        {
+          "quote": "The priest, realizing I had rushed the process, quickly shouted. “Oh… I guess… I pronounce you husband and wife! And you may kiss your luna!”",
+          "chapter": "Chapter 5",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "early_arc_shape": {
+      "score": 8,
+      "rationale": "The narrative trajectory builds rapidly across the initial chapters without sagging. The plot moves cleanly from devastating betrayal to extortion, travel, altar showdown, and an assertive romantic pivot where the heroine claims her new status.",
+      "evidence": [
+        {
+          "quote": "He was blackmailing me with collective interests and my brother’s life. If I married Alexander and accepted the King’s reward, they would take care of Edward.",
+          "chapter": "Chapter 2",
+          "verified": true
+        },
+        {
+          "quote": "“Stop.” He gave me that same sincere look from earlier. “Evelyn, you don’t have to force yourself to do this. I will allow you to not marry me without consequences.”",
+          "chapter": "Chapter 5",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "engine_durability": {
+      "score": 6,
+      "rationale": "The engine rests on classic, proven serialized pillars: secret identity and faked infirmity, the Alpha King's political interference, blackmail regarding her brother's life support, and the inevitable regret of the ex-lover. However, durability is inferred only from the setup and synopsis because middle chapters were not provided, capping confidence.",
+      "evidence": [
+        {
+          "quote": "“Everything else should proceed as usual, and we must respect the king's arrangements. But just like before, prepare those things for me. I want to teach this young girl a lesson about her recklessness.”",
+          "chapter": "Chapter 2",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "end_motivation": {
+      "score": 5,
+      "rationale": "Long-term mystery threads are seeded around Alexander's true agenda, unmasking his health to the pack, and defeating the Alpha King's political schemes. However, without late chapters provided, evaluating whether these payoffs stay open late into the serialization requires inferring from the opening premise alone.",
+      "evidence": [
+        {
+          "quote": "Alexander was out to disprove the famous phrase, ‘third times the charm’. He was willing to ensure that this marriage did not take place.",
+          "chapter": "Chapter 2",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "romance_tension": {
+      "score": 8,
+      "rationale": "The couple's chemistry sparks immediately through mutual protection and testing. Evelyn demonstrates loyalty by defending his honor before even seeing his face, while Alexander defends her against her abusive family and offers her voluntary freedom, prompting her bold marital kiss.",
+      "evidence": [
+        {
+          "quote": "“Shut up, Samantha!” I hissed. “Even if Alexander is disabled, he still deserves your respect. These things here are just normal tools that allow him to be able to function.”",
+          "chapter": "Chapter 4",
+          "verified": true
+        },
+        {
+          "quote": "“Yes, I do,” I told him breathlessly. I leaned down and pressed my lips to his. I felt him go stiff, probably from shock from my boldness.",
+          "chapter": "Chapter 5",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "audio_adaptability": {
+      "score": 8,
+      "rationale": "The writing is dialogue-driven with crisp, emotionally charged scenes and clear physical staging. POV switches are clean and require minimal restructuring, while visual elements like the mask, wheelchair, and proxy altar carry sharp auditory impact.",
+      "evidence": [
+        {
+          "quote": "“One more pointless word and I will happily extend the punishment for you as well,” Alexander snarled. “It seems that the both of you could deeply benefit from some decent self-reflection.”",
+          "chapter": "Chapter 5",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "us_market_fit": {
+      "score": 8,
+      "rationale": "The story directly aligns with core US romantasy appetites: rejected/betrayed mate dynamics, secret identity billionaire Alphas, and vindictive stepfamily face-slaps. The prose is clean, accessible, and natural for American commercial narration.",
+      "evidence": [
+        {
+          "quote": "The young Alpha had been praised for being handsome and highly skilled in battle. He had defeated many poorly managed or undeserving Alphas and had earned the title of War God.",
+          "chapter": "Chapter 2",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    }
+  },
+  "contentGate": {
+    "flagged": false,
+    "type": "",
+    "note": "",
+    "evidence": [],
+    "judgeFlagged": false,
+    "readerFlags": []
+  },
+  "hookMetrics": {
+    "chaptersLogged": 5,
+    "strongHookEndings": 4,
+    "averageHookStrength": 2
+  },
+  "lengthEstimate": {
+    "totalChapters": 323,
+    "avgWordsPerChapter": 1369,
+    "estimatedTotalWords": 442187,
+    "estimatedAudioHours": 49.1
+  },
+  "quoteCheck": {
+    "total": 12,
+    "verified": 12
+  },
+  "judge": {
+    "opening_promise_statement": "After being betrayed by her fiance and sold to a feared, crippled War God Alpha to pay for her brother's medical care, an overlooked heroine discovers her new husband is secretly powerful, gorgeous, and ready to avenge her against everyone who wronged her.",
+    "central_engine": "A dual-identity dynamic where Evelyn tries to protect her comatose brother and survive marriage to a terrifying warlord, while Alexander hides his healed, formidable identity to test her loyalties amid political threats from the Alpha King.",
+    "strengths": [
+      "Immediate, high-impact melodrama that hooks listeners within the opening scenes via visceral family betrayal.",
+      "Strong romantic chemistry established swiftly through mutual defense and an aggressive, assertive heroine.",
+      "Highly marketable US Romantasy tropes combining the substitute bride, beast-to-prince transformation, and werewolf pack hierarchy."
+    ],
+    "risks": [
+      "Unverified middle-arc durability due to absent middle chapters, risking repetitive confrontation cycles with the stepfamily.",
+      "Risk of deflating romantic tension too early if Alexander's faked disability and true appearance are revealed prematurely without new narrative obstacles."
+    ],
+    "red_flags": [],
+    "one_line_pitch": "Traded away to a terrifying, crippled War God Alpha to save her dying brother, a betrayed heroine discovers her dangerous new husband is secretly whole, lethal, and determined to make her enemies pay.",
+    "mainWeakness": "Dependence on standard web novel tropes that risk repetitive villain cycles once the central identity reveal takes place.",
+    "conditionsForAdaptation": "Adapters must ensure Alexander's physical deception and hidden agenda are drawn out with escalating external friction rather than resolving in an early anticlimax. The political rivalry with the Alpha King and the mystery of the car crash must be built into substantive serialized subplots to sustain listener retention. Evelyn's agency must remain central, particularly regarding trade route management and pack administration, preventing her from becoming a passive damsel.",
+    "human_check_questions": [
+      "Does Alexander's secret identity and recovery reveal happen gradually across multiple plot arcs, or is it disclosed too early in the middle chapters?",
+      "Does Evelyn's comatose twin brother Edward play an active role in middle-tier narrative arcs, or does he remain a forgotten plot device?",
+      "How is the Alpha King developed as a primary antagonist to sustain high stakes once the stepfamily is defeated?"
+    ]
+  },
+  "myCall": "",
+  "myReason": "",
+  "readerLogs": {
+    "opening": {
+      "chapters": [
+        {
+          "chapter": "Chapter 1",
+          "summary": "Evelyn expects Liam to propose to her, only to be humiliated when he asks for her stepsister Samantha's hand instead, while her stepmother reveals they have arranged another marriage for Evelyn.",
+          "open_question": "Who have Evelyn's father and stepmother arranged for her to marry, and what will she do now that Liam has betrayed her?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "My stomach filled with dread and I instantly knew that it wasn’t good.",
+          "romance_beat": "Betrayal and false-lover rejection: Evelyn's expected proposal turns into total betrayal as Liam claims he never loved her and chooses her stepsister.",
+          "audio_concerns": "Multiple characters talking in close proximity in the drawing room requires clear vocal differentiation for Isabella, Samantha, and Evelyn.",
+          "ages": [],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 2",
+          "summary": "Evelyn learns she is being married off to the disfigured War God Alpha Alexander to fund life support for her comatose twin brother Edward, while Alexander secretly plots to frighten her away.",
+          "open_question": "What test or fright has Alexander prepared to run Evelyn off, and will Evelyn be able to endure it to save her brother?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "Alexander was out to disprove the famous phrase, ‘third times the charm’. He was willing to ensure that this marriage did not take place.",
+          "romance_beat": "Arranged marriage trope setup with high antagonism: the male lead is determined to scare off the heroine before they even meet.",
+          "audio_concerns": "Abrupt POV transition from Evelyn's first-person perspective to Alexander's third-person perspective near the end of the chapter needs distinct narrative pacing.",
+          "ages": [
+            "Alexander is twenty-eight",
+            "Hell, I was only twenty-two, just four years older than my sister."
+          ],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 3",
+          "summary": "Evelyn prepares for her wedding under the snide remarks of Samantha, but is surprised by the luxury Alexander provides for her journey to Kingston Hall.",
+          "open_question": "What kind of reception awaits Evelyn once she steps foot inside Kingston Hall?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "The journey to Kingston Hall was long and I hadn’t officially arrived at Alexander's pack until that afternoon. All I felt was nervousness.",
+          "romance_beat": "Care from afar: the male lead secretly arranges lavish accommodations and limousines, giving Evelyn her first taste of being pampered.",
+          "audio_concerns": "Quiet, introspective scene changes between the dressing room, the medical room with her comatose brother, and the departure cars.",
+          "ages": [],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 4",
+          "summary": "At Kingston Hall, Evelyn defends Alexander against Samantha's insults regarding proxy wedding items, prompting Alexander himself to roll in and threaten Samantha.",
+          "open_question": "Will Alexander actually follow through on his threat to cut out Samantha's tongue, and how will Evelyn react to him?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "“Is that all?” he asked casually. “For someone with such a loose tongue, I think you deserve to have it removed.”",
+          "romance_beat": "First meeting: Evelyn defends Alexander's dignity without knowing he is listening, and he enters displaying commanding presence and mysterious physical allure.",
+          "audio_concerns": "Alexander's voice requires a low, cold, resonant authority to convey menace while seated in a wheelchair.",
+          "ages": [],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 5",
+          "summary": "Alexander confines Samantha for a month and offers Evelyn a chance to back out of the wedding, but Evelyn impulsively kisses him to force the marriage through.",
+          "open_question": "How will Alexander react to Evelyn aggressively kissing him and sealing their marriage after his plan to scare her off failed?",
+          "ending_type": "romantic_spike",
+          "end_hook_strength": 2,
+          "ending_quote": "The priest, realizing I had rushed the process, quickly shouted. “Oh… I guess… I pronounce you husband and wife! And you may kiss your luna!”",
+          "romance_beat": "First kiss and wedding vows completed under tension, with the heroine initiating physical intimacy to lock down the arranged bond.",
+          "audio_concerns": "The priest's flustered delivery and overlapping dialogue during the hasty marriage pronouncement need careful comedic timing.",
+          "ages": [],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Can Evelyn survive marriage to the intimidating War God Alpha Alexander and secure medical care for her twin brother while keeping Alexander from uncovering her true motives?",
+      "open_threads": [
+        "Alexander's deception regarding his true health, appearance, and intentions to test Evelyn.",
+        "The financial support and survival of Evelyn's comatose twin brother Edward.",
+        "Samantha's one-month forced confinement and her inevitable scheme for revenge.",
+        "Liam's lingering jealousy and regret after seeing Evelyn dressed as a noble Luna.",
+        "The Alpha King's political plot to weaken Alexander through an arranged low-tier marriage."
+      ],
+      "pacing_notes": "The pacing across these first five chapters is swift and hits key audio serial milestones early. The betrayal, arranged marriage blackmail, bridal makeover, and altar confrontation unfold with minimal filler, delivering the main couple's first meeting and first kiss by Chapter 5."
+    }
+  },
+  "usage": [
+    {
+      "step": "reader:opening",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 9442,
+      "output_tokens": 1374
+    },
+    {
+      "step": "judge",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 12491,
+      "output_tokens": 2023
+    }
+  ]
+}

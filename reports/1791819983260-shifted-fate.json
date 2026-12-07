@@ -1,0 +1,424 @@
+{
+  "id": "1791819983260-shifted-fate",
+  "createdAt": "2026-10-12T15:46:23.260Z",
+  "provider": "Gemini (free tier)",
+  "model": "gemini-3.8-flash",
+  "durationSec": 66,
+  "input": {
+    "title": "Shifted Fate",
+    "platform": "GoodNovel — https://www.goodnovel.com/book/Shifted-Fate_31000816846 (by Alicia S. Rivers)",
+    "subgenre": "Werewolf, rebirth / second chance, revenge, betrayed Luna, new mate",
+    "readCount": "1.5M views, rated 9.7",
+    "totalChapters": "655 (completed)",
+    "synopsis": "Amy was the Luna of her pack, pregnant with the Alpha's pup, when he betrayed her and took her life and that of her pup. When she wakes up six years earlier, she decides to change everything, and revenge becomes her focus.",
+    "middleLabel": "",
+    "endingLabel": "",
+    "sectionsProvided": [
+      "opening"
+    ],
+    "wordCounts": {
+      "opening": 10636,
+      "middle": 0,
+      "ending": 0
+    }
+  },
+  "weightedScore": 48.5,
+  "decision": "KILL",
+  "decisionRule": 1,
+  "decisionReasons": [
+    "Fails to grab: Hook Density (first ~8-10 chapters / first hour) 4/10 (< 5), high confidence",
+    "Content flagged for human check: beyond_platform_norms — Depicts an unmedicated, non-consensual forced Cesarean section using silver instruments specifically designed to maximize pain, followed by the murder of the newborn pup.",
+    "Score 48.5 < 60"
+  ],
+  "contentCheck": true,
+  "failedGates": [
+    "Fails to grab"
+  ],
+  "warnings": [],
+  "lowConfidenceDims": [
+    "engine_durability",
+    "end_motivation"
+  ],
+  "estimatedSourceHours": 77.4,
+  "expansionNeededHours": 22.6,
+  "scores": {
+    "opening_promise": {
+      "score": 8,
+      "rationale": "The premise is immediate, high-stakes, and emotionally devastating: a pregnant Luna whose mate executes an unmedicated silver C-section on her wakes up six years in the past on her eighteenth birthday determined to conceal her scent, defy fate, and destroy her betrayers. The core emotional promise of second-chance revenge is established within the first two chapters without ambiguity.",
+      "evidence": [
+        {
+          "quote": "This time around, no one will hurt you.",
+          "chapter": "Chapter 2",
+          "verified": true
+        },
+        {
+          "quote": "Because make no mistake, Brandon and Shannon would pay.",
+          "chapter": "Chapter 2",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "hook_density": {
+      "score": 4,
+      "rationale": "Following an explosive opening in chapters 1 and 2, episode cutoffs sharply decelerate into flat, slice-of-life endings. Multiple chapters close on mundane actions like eating conveyor belt sushi or finishing makeover preparations rather than narrative spikes that compel coin unlocks.",
+      "evidence": [
+        {
+          "quote": "Then I grabbed for my plates. “Let’s eat, then we can go back to the house.” So that’s what we did.",
+          "chapter": "Chapter 8",
+          "verified": true
+        },
+        {
+          "quote": "I nodded as I stood and kissed my mother goodbye before I left.",
+          "chapter": "Chapter 3",
+          "verified": true
+        },
+        {
+          "quote": "This was going to be good.",
+          "chapter": "Chapter 10",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "early_arc_shape": {
+      "score": 4,
+      "rationale": "The narrative opens with extreme life-or-death stakes before sharply downshifting into low-stakes domestic melodrama: an extended flight, dress shopping, and mall confrontations over jewelry. The transition from a visceral survival-revenge tragedy to high school mall bullying causes severe tonal whiplash that undercuts the opening momentum.",
+      "evidence": [
+        {
+          "quote": "I don’t want my pup ripped from my stomach only for him to smell himself on him.",
+          "chapter": "Chapter 5",
+          "verified": true
+        },
+        {
+          "quote": "“Put that down and what do you mean homecoming ball?”",
+          "chapter": "Chapter 7",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "engine_durability": {
+      "score": 5,
+      "rationale": "Middle chapters were not provided, so engine durability must be inferred from the setup. While the witch lineage and Aurora's hypnosis introduce external intrigue, whisking the heroine away to her father's pack stalls the primary revenge engine against Brandon before it even begins, threatening to dissolve the premise into episodic pack squabbles.",
+      "evidence": [
+        {
+          "quote": "Any time someone says her name, or he sees her, his eyes glaze over and he won’t shut the heck up about her.",
+          "chapter": "Chapter 9",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "end_motivation": {
+      "score": 4,
+      "rationale": "Late chapters were not provided, so end-game durability is inferred. There are lingering questions around breaking the mate bond, confronting Brandon, and the Lycan King mention, but the narrative rapidly pivots away from the overarching revenge arc to local pack politics, obscuring the long-term finish line.",
+      "evidence": [
+        {
+          "quote": "I would take the Lycan King over Brandon.",
+          "chapter": "Chapter 3",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "romance_tension": {
+      "score": 2,
+      "rationale": "The central romantic pull is virtually nonexistent across chapters 2 through 10. The former mate is entirely removed from the physical setting, the protagonist completely rejects him with disgust, and no new love interest is introduced beyond a brief, offhand joke about the Lycan King.",
+      "evidence": [
+        {
+          "quote": "Brandon would be the last male I would ever touch this time around.",
+          "chapter": "Chapter 3",
+          "verified": true
+        },
+        {
+          "quote": "Even if she hadn’t already fucked him, which I am sure she has, I wouldn’t have wanted him. He is mean and vindictive. And just…small.",
+          "chapter": "Chapter 6",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "audio_adaptability": {
+      "score": 6,
+      "rationale": "The prose is dialogue-heavy and features clear, straightforward staging that narrators can handle easily. However, audio delivery is hampered by extensive internal monologue about fashion, makeover montages, and repetitive arguments between she-wolves.",
+      "evidence": [
+        {
+          "quote": "I started with her hair. I used my blow dryer to finish drying it, then I curled it. Once she was curled, I twisted her hair up and pinned it into a loose up do with curls falling out.",
+          "chapter": "Chapter 10",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "us_market_fit": {
+      "score": 5,
+      "rationale": "The rebirth, betrayed Luna, and scent-masking tropes are staple hits with US romantasy listeners. However, the graphic surgical infanticide and torture in Chapter 1 push standard platform boundaries and present significant content-moderation friction.",
+      "evidence": [
+        {
+          "quote": "“Don’t use any anesthetic. She should feel everything.”",
+          "chapter": "Chapter 1",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    }
+  },
+  "contentGate": {
+    "flagged": true,
+    "type": "beyond_platform_norms",
+    "note": "Depicts an unmedicated, non-consensual forced Cesarean section using silver instruments specifically designed to maximize pain, followed by the murder of the newborn pup.",
+    "evidence": [
+      {
+        "quote": "“Don’t use any anesthetic. She should feel everything.”",
+        "chapter": "Chapter 1",
+        "verified": true
+      },
+      {
+        "quote": "I cried silently as the doctor cut into my abdomen, and I felt my baby thrash inside. He knew it was too early to be born. This was a death sentence for both of us.",
+        "chapter": "Chapter 1",
+        "verified": true
+      }
+    ],
+    "judgeFlagged": true,
+    "readerFlags": [
+      {
+        "chapter": "Chapter 1",
+        "type": "beyond_platform_norms",
+        "note": "Brutal forced extraction of an unborn pup using silver instruments without anesthesia, leading to murder.",
+        "quote": "Don’t use any anesthetic. She should feel everything.",
+        "verified": true
+      }
+    ]
+  },
+  "hookMetrics": {
+    "chaptersLogged": 10,
+    "strongHookEndings": 6,
+    "averageHookStrength": 1.7
+  },
+  "lengthEstimate": {
+    "totalChapters": 655,
+    "avgWordsPerChapter": 1064,
+    "estimatedTotalWords": 696920,
+    "estimatedAudioHours": 77.4
+  },
+  "quoteCheck": {
+    "total": 15,
+    "verified": 15
+  },
+  "judge": {
+    "opening_promise_statement": "After being brutally butchered and having her unborn pup murdered by her mate, a reborn Luna returns to the past on her eighteenth birthday to hide her scent, reject the bond, and exact merciless revenge.",
+    "central_engine": "Amy's ongoing effort to conceal her scent and awaken her dormant witch-wolf lineage to destroy Alpha Brandon, complicated by side threats like the mind-controlling she-wolf Aurora.",
+    "strengths": [
+      "High-impact, emotionally searing prologue that establishes clear villain hatred and audience empathy.",
+      "Popular second-chance rebirth trope with clear stakes regarding scent-masking and bond rejection.",
+      "Fast, accessible first-person dialogue that translates naturally to episodic audio delivery."
+    ],
+    "risks": [
+      "Complete absence of a viable romantic lead or romantic push-pull in the opening ten chapters.",
+      "Sharp drop in narrative stakes after chapter 2, transitioning from life-or-death revenge to trivial mall dress fights.",
+      "Extremely graphic surgical violence and infanticide in the opening scene that presents platform risk."
+    ],
+    "red_flags": [
+      "Graphic depiction of an unmedicated Cesarean section using silver blades resulting in the death of an unborn infant in Chapter 1."
+    ],
+    "one_line_pitch": "Murdered by her mate on the operating table, a Luna wakes six years in the past to mask her scent, master hidden magic, and make her former pack pay.",
+    "mainWeakness": "Total romantic vacuum after Chapter 1, stalling the core romantasy engine while shifting focus to petty mall rivalries.",
+    "conditionsForAdaptation": "Adapting this title requires toning down the graphic surgical infanticide in Chapter 1 to fit standard audio distributor policies. The writing team must urgently introduce the true romantic lead (such as the Lycan King) within the first five episodes rather than leaving the heroine in a romantic void. Additionally, chapters 6 through 10 must be restructured to cut the mundane shopping sequences in favor of active revenge and supernatural tension.",
+    "human_check_questions": [
+      "Does the middle text introduce a genuine second-chance love interest (e.g., the Lycan King), and if so, at what chapter does that dynamic take over?",
+      "Does Brandon return to the narrative early enough to sustain the revenge engine, or does the story remain sidetracked by secondary pack drama?",
+      "How graphically are subsequent violent or abusive scenes described later in the book?"
+    ]
+  },
+  "myCall": "",
+  "myReason": "",
+  "readerLogs": {
+    "opening": {
+      "chapters": [
+        {
+          "chapter": "Chapter 1",
+          "summary": "Alpha Brandon and stepsister Shannon subject a pregnant Amy to an unmedicated silver Cesarean section, killing her pup and mortally wounding her before she freezes them with alpha power and dies.",
+          "open_question": "How will Amy obtain a second chance at life, and can she prevent the tragic deaths of herself and her child?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "And then I was free.",
+          "romance_beat": "Brutal destruction and bloody severance of the fated mate bond through betrayal and murder.",
+          "audio_concerns": "Visceral gore and surgical trauma (silver blade slicing flesh, screaming without anesthesia) that require careful sound design to avoid sounding excessively graphic.",
+          "ages": [],
+          "contentFlags": [
+            {
+              "type": "beyond_platform_norms",
+              "note": "Brutal forced extraction of an unborn pup using silver instruments without anesthesia, leading to murder.",
+              "quote": "Don’t use any anesthetic. She should feel everything.",
+              "verified": true
+            }
+          ],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 2",
+          "summary": "Amy awakens six years in the past on her eighteenth birthday, breaks stepsister Shannon's finger upon catching her sneaking around, and swears revenge against Shannon and Brandon.",
+          "open_question": "How will Amy successfully hide her scent to keep Brandon from discovering they are mates?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 2,
+          "ending_quote": "Because make no mistake, Brandon and Shannon would pay.",
+          "romance_beat": "Vow to reject and avoid the fated mate bond entirely in favor of survival and revenge.",
+          "audio_concerns": "Bone-cracking sound effects when Amy breaks Shannon's finger, along with rapid mental transitions between timelines.",
+          "ages": [
+            "Happy birthday, baby.",
+            "I found my mate on my eighteenth birthday.",
+            "It was twenty eighteen; I went back six years."
+          ],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 3",
+          "summary": "Amy prepares to spend the summer at her father's pack while Shannon has a tantrum, revealing Brandon caught Amy's scent on borrowed clothing.",
+          "open_question": "What help or protection will Amy's biological father provide to mask her from Brandon?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "I nodded as I stood and kissed my mother goodbye before I left.",
+          "romance_beat": "Vehement public disavowal of Brandon; Amy declares she would rather mate the mythical Lycan King.",
+          "audio_concerns": "High-pitched screeching and physical slap sound effects during the kitchen confrontation.",
+          "ages": [
+            "Last month, Brandon turned eighteen"
+          ],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 4",
+          "summary": "Uncle Ronnie flies Amy to the Silvermoon Pack, where her father Alpha Devlin welcomes her and demands to know what trouble she is running from.",
+          "open_question": "Will Alpha Devlin believe Amy's unbelievable tale of time travel and future murder?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "So finally I settled fully and told my story.",
+          "romance_beat": "None.",
+          "audio_concerns": "Mind-link voice effects and overlapping emotional dialogue during the reunion.",
+          "ages": [
+            "wolves stopped aging at twenty-five"
+          ],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 5",
+          "summary": "Devlin reveals his own witch lineage and prior time loop, explaining he faked his mate betrayal to protect Amy, and promises to train her in scent masking.",
+          "open_question": "What will Devlin's rigorous training entail, and will Amy be able to harness her latent witch abilities?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 2,
+          "ending_quote": "“You would start a war.” I shook my head and left with a last hug from my dad.",
+          "romance_beat": "A tragic look at a broken mate bond: Devlin sacrificing his mate connection to save his child.",
+          "audio_concerns": "Deep wolf vocal shifts (Loki speaking) and furniture-smashing impact effects.",
+          "ages": [
+            "living until I was twenty-four",
+            "I had mine when I was your age as well."
+          ],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 6",
+          "summary": "Amy reunites with best friend Cassie, discusses her dormant wolf Nix, and learns that unranked wolves are being harassed in the pack due to the lack of a Luna.",
+          "open_question": "How will Amy handle the pack bullies targeting her best friend while keeping her true identity protected?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "I would handle her as soon as I could.",
+          "romance_beat": "Amy expresses disgust at Brandon's aura and lack of true devotion.",
+          "audio_concerns": "Internal telepathic banter between Amy and her wolf Nix.",
+          "ages": [
+            "The big eighteen."
+          ],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 7",
+          "summary": "While dress shopping for a homecoming ball, Amy intervenes when bully Amanda physically corners Cassie, using her wolf aura to claim the dress.",
+          "open_question": "How will the pack bullies react when Amy openly defies them in public?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "I knew we would have an interesting conversation with my father tonight.",
+          "romance_beat": "None.",
+          "audio_concerns": "Vocal shift representing the smoky, dominant cadence when wolf Nix takes control of Amy's speech.",
+          "ages": [],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 8",
+          "summary": "At a jewelry store, Amy clashes with newcomer Aurora, who claims she will be the Alpha's next mate, and discovers Aurora is inciting pack discord.",
+          "open_question": "What is Aurora's real agenda, and why does Alpha Devlin seem receptive to her?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "Then I grabbed for my plates. “Let’s eat, then we can go back to the house.” So that’s what we did.",
+          "romance_beat": "None.",
+          "audio_concerns": "Ambient mall noise and cutlery sounds during the conveyor-belt sushi scene.",
+          "ages": [],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 9",
+          "summary": "Amy confronts her father over the pack's breakdown and realizes Devlin and Ronnie enter an unnatural hypnotic trance whenever Aurora is mentioned.",
+          "open_question": "Is Aurora using magical mind control or witchcraft to enthrall the Alpha and his Beta?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "Something was horribly wrong here. And I didn’t have long to figure it out.",
+          "romance_beat": "Unnatural infatuation contrasted against genuine fated mate bonds.",
+          "audio_concerns": "Subtle vocal modulation needed to portray the glazed, unfocused trance states of Devlin and Ronnie.",
+          "ages": [],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 10",
+          "summary": "Amy styles Cassie and herself in glamorous attire for the homecoming ball, preparing to face pack politics and uncover Aurora's spell.",
+          "open_question": "What will happen when Amy and Cassie arrive at the homecoming ball dressed in the contested gowns and jewels?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 2,
+          "ending_quote": "This was going to be good.",
+          "romance_beat": "None.",
+          "audio_concerns": "Pacing during an extended cosmetic makeover montage.",
+          "ages": [],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Can Amy master her newfound witch lineage to conceal her scent from Brandon, unravel Aurora's magical manipulation over her father's pack, and alter her tragic fate?",
+      "open_threads": [
+        "Aurora's hypnotic influence/enchantment over Alpha Devlin and Beta Ronnie",
+        "Amy's dormant wolf Nix and the mystery surrounding her delayed shifting and witch powers",
+        "Upcoming scent-masking training with Alpha Devlin",
+        "Confrontation with Amanda and Aurora at the homecoming ball",
+        "Reconciliation and revealing the truth to Amy's mother",
+        "Brandon's pursuit of Amy once she returns from summer break"
+      ],
+      "pacing_notes": "The story opens with an explosive, high-stakes prologue in Chapter 1, followed by a standard second-chance regression setup in Chapters 2-5. Pacing decelerates substantially in Chapters 6-8, shifting from life-and-death survival to mundane high school mall shopping and petty dress rivalries. Momentum picks back up in Chapter 9 with the revelation of Aurora's mind-control magic, setting up solid social confrontation stakes for the homecoming ball."
+    }
+  },
+  "usage": [
+    {
+      "step": "reader:opening",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 14697,
+      "output_tokens": 2270
+    },
+    {
+      "step": "judge",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 18634,
+      "output_tokens": 2087
+    }
+  ]
+}

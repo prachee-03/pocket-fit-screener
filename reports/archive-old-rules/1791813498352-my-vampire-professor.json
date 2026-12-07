@@ -1,0 +1,262 @@
+{
+  "id": "1791813498352-my-vampire-professor",
+  "createdAt": "2026-10-12T13:58:18.352Z",
+  "provider": "Gemini (free tier)",
+  "model": "gemini-3-flash-preview, gemini-3.8-flash",
+  "durationSec": 150,
+  "input": {
+    "title": "My Vampire Professor",
+    "platform": "GoodNovel — https://www.goodnovel.com/book/My-Vampire-Professor_31000716475 (by Eve Above Story, 132.9K views, rated 9.9)",
+    "genre": "Vampire, professor / student, age gap, one-night stand, campus romance",
+    "totalChapters": "350 (completed)",
+    "synopsis": "After catching her boyfriend kissing his \"childhood friend\", Tessa gets drunk, and she wakes up next to the gorgeous \"call boy\" she thinks her best friend hired. She leaves cash and runs. Then he walks into her classroom: he is her new professor, Joseph Evergreen. In front of the whole class he hands her a grocery bag holding the bra and money she left at his place, and she slowly realizes there is something not quite human about him.",
+    "middleLabel": "",
+    "endingLabel": "",
+    "sectionsProvided": [
+      "opening"
+    ],
+    "wordCounts": {
+      "opening": 5861,
+      "middle": 0,
+      "ending": 0
+    }
+  },
+  "weightedScore": 70,
+  "decision": "HUMAN READ",
+  "failedGates": [],
+  "scores": {
+    "opening_promise": {
+      "score": 8,
+      "rationale": "The premise crystallizes immediately within four short chapters: dumped after being cheated on, Tessa has an accidental one-night stand with a gorgeous man she mistakes for a call boy, only to discover he is her new writing professor and a supernatural predator. The dramatic expectation of forbidden campus romance mixed with vampire lore is set up efficiently without narrative clutter.",
+      "evidence": [
+        {
+          "quote": "Christopher Moore was alive hundreds of years ago. He would have to be some immortal vampire or something,” I teased in return.",
+          "chapter": "Chapter 1",
+          "verified": true
+        },
+        {
+          "quote": "It felt as if the walls had closed in when I looked up at the Professor. Joseph Evergreen. My one-night stand.",
+          "chapter": "Chapter 4",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "hook_density": {
+      "score": 8,
+      "rationale": "Every single provided chapter ends on an escalating micro-hook: chapter 1 introduces the intense stranger, chapter 2 delivers the bite, chapter 3 drops the call boy misunderstanding revelation, and chapter 4 drops the professor identity reveal. This rapid cliffhanger structure aligns closely with paywalled episode design.",
+      "evidence": [
+        {
+          "quote": "He was staring with such a ravenous look in his eyes. And it was me he was staring at.",
+          "chapter": "Chapter 1",
+          "verified": true
+        },
+        {
+          "quote": "I felt a little stinging at first, but then, on top of the alcohol, there was a new layer of beautiful dizziness.",
+          "chapter": "Chapter 2",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "early_arc_shape": {
+      "score": 8,
+      "rationale": "The first four chapters function as a tight, classic inciting block: a public romantic betrayal, a drunken rebound, a comedic identity mistake, and a sharp status-reversal classroom cliffhanger. The escalation does not sag and immediately reframes the stakes from mundane heartbreak into forbidden supernatural drama.",
+      "evidence": [
+        {
+          "quote": "“That’s the end of it!” I said with my eyes beginning to betray me. “I have done enough for you to make this relationship work, Brian. But I won’t try for a cheater.”",
+          "chapter": "Chapter 1",
+          "verified": true
+        },
+        {
+          "quote": "It felt as if the walls had closed in when I looked up at the Professor. Joseph Evergreen. My one-night stand.",
+          "chapter": "Chapter 4",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "engine_durability": {
+      "score": 5,
+      "rationale": "At 350 chapters total, the completed novel yields approximately 57 hours of audio, falling significantly short of Pocket FM's 100-200 hour target. Because middle chapters were not provided, confidence is low, but campus-bound student/professor romance typically exhausts its secrets quickly unless broadened into external vampire court or supernatural faction warfare.",
+      "evidence": [
+        {
+          "quote": "“A lot of the money I have is due to the investments I’ve made,” he answers casually. “I just recently moved here.”",
+          "chapter": "Chapter 3",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "end_motivation": {
+      "score": 5,
+      "rationale": "Late chapters were not provided, limiting assessment confidence. While the identity of Joseph as an immortal author/vampire and Tessa's transformation or mating bond provide natural romantic end-goals, it is unclear whether high-stakes external mysteries remain open into the finale or if the plot collapses into domestic resolution.",
+      "evidence": [
+        {
+          "quote": "“Christopher Moore was alive hundreds of years ago. He would have to be some immortal vampire or something,” I teased in return.",
+          "chapter": "Chapter 1",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "romance_tension": {
+      "score": 7,
+      "rationale": "The push-pull is strong due to the sharp contrast between Tessa's modern, defensive mindset and Joseph's old-fashioned, possessive seriousness. Having them sleep together in chapter 2 slightly deflates slow-burn physical tension, but the resulting social awkwardness and professor-student hierarchy effectively establish fresh emotional barriers.",
+      "evidence": [
+        {
+          "quote": "“Yes,” he answered. “I would never just toss you aside after having sex with you.”",
+          "chapter": "Chapter 3",
+          "verified": true
+        },
+        {
+          "quote": "“Excuse me, but there’s nothing wrong with having a one-night stand in this day and age.”",
+          "chapter": "Chapter 4",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "audio_adaptability": {
+      "score": 8,
+      "rationale": "The narrative is first-person, highly conversational, and dialogue-driven, keeping visual clutter and system mechanics to zero. The cast is compact and clear, meaning single-voice or dual-narrator audio production can execute it smoothly without costly restructuring.",
+      "evidence": [
+        {
+          "quote": "“Why would you give me money?” He asked, just as I pulled a 20 out of my purse.",
+          "chapter": "Chapter 3",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "us_market_fit": {
+      "score": 8,
+      "rationale": "Student-professor romance, accidental one-night stands, and vampire tropes remain dominant bestsellers across US Romantasy and BookTok circles. The tone and colloquial American English read naturally with no obvious cultural friction.",
+      "evidence": [
+        {
+          "quote": "Mistaking the stranger for a callboy, a drunken Tessa goes to his luxury villa for a passionate encounter where he seemingly bites her neck.",
+          "chapter": "Chapter 2",
+          "verified": false
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": true
+    }
+  },
+  "hookMetrics": {
+    "chaptersLogged": 4,
+    "strongHookEndings": 4,
+    "averageHookStrength": 2.5
+  },
+  "lengthEstimate": {
+    "totalChapters": 350,
+    "avgWordsPerChapter": 1465,
+    "estimatedTotalWords": 512750,
+    "estimatedAudioHours": 57
+  },
+  "quoteCheck": {
+    "total": 12,
+    "verified": 11
+  },
+  "judge": {
+    "opening_promise_statement": "A heartbroken college senior seeking a no-strings rebound sleeps with a wealthy stranger she thinks is a call boy, only to discover he is her immortal vampire professor.",
+    "central_engine": "The forbidden friction between student and professor compounded by Joseph's concealed immortal vampire identity and possessive claim over Tessa.",
+    "strengths": [
+      "High-velocity opening that establishes the core conflict, the trope inversion, and the romantic obstacle within four chapters.",
+      "Flawless match for dominant US BookTok tropes: vampire romance, professor/student forbidden love, and mistaken identity.",
+      "Dialogue-heavy, audio-friendly prose structure requiring minimal adaptation rewrites."
+    ],
+    "risks": [
+      "Source material length: 350 chapters equals roughly 57 hours of audio, requiring extensive plot expansion to sustain a 100-200 hour Pocket FM run.",
+      "Premature consummation in chapter 2 burns through the initial sexual tension very early, risking repetitive push-pull beats later on."
+    ],
+    "red_flags": [],
+    "one_line_pitch": "After accidentally hooking up with an immortal vampire she mistook for a paid escort, a college senior walks into class to find him standing at the lectern as her new professor.",
+    "one_line_kill_reason": "Total source length generates only ~57 audio hours, requiring major narrative padding to reach Pocket FM's 100+ hour monetization threshold.",
+    "decision_explanation": "My Vampire Professor presents an exceptionally strong, commercial opening with immediate audio retention potential and textbook US Romantasy appeal. Its rapid hook execution and clean dialogue-driven craft make the free-to-paid conversion in chapters 1-10 highly viable. However, at only 350 completed chapters (~57 hours), an acquisition is justified only if the writers' room is commissioned to expand secondary supernatural arcs to double its runtime.",
+    "human_check_questions": [
+      "Does the middle chapter run introduce wider supernatural world-building (rival vampire covens, hunters, or court politics), or does the plot remain confined to cyclical campus romance?",
+      "How does the novel handle student-teacher institutional boundaries and consent later in the story to ensure compliance with platform policy standards?",
+      "Is the author open to an extended adaptation contract allowing original episodic plot expansion beyond the 350 source chapters?"
+    ]
+  },
+  "readerLogs": {
+    "opening": {
+      "chapters": [
+        {
+          "chapter": "Chapter 1",
+          "summary": "Tessa breaks up with her cheating, controlling boyfriend Brian at his birthday party and later encounters a mysterious, handsome stranger outside a bar.",
+          "open_question": "Who is the handsome stranger staring at Tessa with such intensity?",
+          "ending_type": "romantic_spike",
+          "end_hook_strength": 2,
+          "ending_quote": "He was staring with such a ravenous look in his eyes. And it was me he was staring at.",
+          "romance_beat": "First meeting between the protagonist and the mysterious love interest.",
+          "audio_concerns": "The transition from a loud, crowded party to a neon-lit bar street requires distinct soundscape layering.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 2",
+          "summary": "Mistaking the stranger for a callboy, a drunken Tessa goes to his luxury villa for a passionate encounter where he seemingly bites her neck.",
+          "open_question": "Why did the stranger's eyes turn red, and what was the 'stinging' sensation Tessa felt during their encounter?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 2,
+          "ending_quote": "I felt a little stinging at first, but then, on top of the alcohol, there was a new layer of beautiful dizziness.",
+          "romance_beat": "A high-heat one-night stand with supernatural undertones (the bite).",
+          "audio_concerns": "The sound of the running sink during the intimate scene needs to be balanced so it doesn't drown out the dialogue.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 3",
+          "summary": "Tessa wakes up with a bite mark and tries to pay Joseph for his 'services,' only to realize through a phone call that Ruby never hired a callboy.",
+          "open_question": "How will Tessa react to the realization that she just had a one-night stand with a powerful stranger who thinks they are dating?",
+          "ending_type": "revelation",
+          "end_hook_strength": 3,
+          "ending_quote": "I’m sorry; I went with that callboy you ordered me— What? Tessa, what are you talking about? I never ordered you a callboy.",
+          "romance_beat": "Morning-after awkwardness and a major misunderstanding regarding the hero's identity.",
+          "audio_concerns": "The phone call audio needs a 'filter' effect to distinguish Ruby's voice from the in-room dialogue.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 4",
+          "summary": "Tessa flees Joseph's house in shame, only to arrive at her new writing course and discover that her one-night stand is her professor, Joseph Evergreen.",
+          "open_question": "How will Tessa survive a semester with her one-night stand as her professor, especially after leaving her bra at his house?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "It felt as if the walls had closed in when I looked up at the Professor. Joseph Evergreen. My one-night stand.",
+          "romance_beat": "The 'Forbidden Romance' trope is established via the student-teacher power dynamic.",
+          "audio_concerns": "The dramatic reveal in the classroom requires a sharp musical sting or a sudden silence to emphasize the shock.",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "How will Tessa manage her academic future and her growing attraction to Joseph Evergreen now that she knows he is her professor and potentially something non-human?",
+      "open_threads": [
+        "The nature of the bite mark on Tessa's neck and Joseph's red eyes.",
+        "The bra and money Tessa left behind at Joseph's villa.",
+        "The writing assignment/test required to stay in Joseph's class.",
+        "Brian's reaction to the breakup and his potential interference."
+      ],
+      "pacing_notes": "The pacing is exceptionally fast, moving from the inciting breakup to the 'one-night stand with the professor' reveal in just four chapters. This high-velocity plotting is perfect for audio retention as it provides a major hook every 10-12 minutes."
+    }
+  },
+  "usage": [
+    {
+      "step": "reader:opening",
+      "model": "gemini-3-flash-preview",
+      "input_tokens": 8209,
+      "output_tokens": 976
+    },
+    {
+      "step": "judge",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 10978,
+      "output_tokens": 1957
+    }
+  ]
+}

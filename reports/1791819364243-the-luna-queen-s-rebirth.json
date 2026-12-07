@@ -1,0 +1,327 @@
+{
+  "id": "1791819364243-the-luna-queen-s-rebirth",
+  "createdAt": "2026-10-12T15:36:04.243Z",
+  "provider": "Gemini (free tier)",
+  "model": "gemini-3.8-flash",
+  "durationSec": 85,
+  "input": {
+    "title": "The Luna Queen's Rebirth",
+    "platform": "GoodNovel — https://www.goodnovel.com/book/The-Luna-Queen-s-Rebirth_31001062738 (by Caroline Above Story)",
+    "subgenre": "Werewolf, rebirth, revenge, Alpha King, stepsister rival, second chance",
+    "readCount": "418.6K views, rated 7.6",
+    "totalChapters": "550 (ongoing)",
+    "synopsis": "On her deathbed, Ellie discovers that her powerful Alpha King husband, Dominic, had wanted her stepsister Vivian ever since they were teenagers, and had crowned Vivian his Luna Queen before Ellie had even died. Fate gives Ellie a second chance: reborn at eighteen, she is done chasing Dominic. But Dominic seems to have changed too, and what happened in her past life may not be as simple as it looked.",
+    "middleLabel": "",
+    "endingLabel": "",
+    "sectionsProvided": [
+      "opening"
+    ],
+    "wordCounts": {
+      "opening": 5463,
+      "middle": 0,
+      "ending": 0
+    }
+  },
+  "weightedScore": 72.5,
+  "decision": "HUMAN READ",
+  "decisionRule": 5,
+  "decisionReasons": [
+    "Score 72.5 in 60–74"
+  ],
+  "contentCheck": false,
+  "failedGates": [],
+  "warnings": [],
+  "lowConfidenceDims": [
+    "engine_durability",
+    "end_motivation"
+  ],
+  "estimatedSourceHours": 83.5,
+  "expansionNeededHours": 16.5,
+  "scores": {
+    "opening_promise": {
+      "score": 9,
+      "rationale": "The opening establishes a razor-sharp, emotionally loaded premise within the very first scene: a dying Luna discovers her mate's betrayal and is granted a rebirth to eighteen. By Chapter 2, she immediately translates that premise into clear action by resolving to reject the mate bond, spurn Dominic, and protect her mother.",
+      "evidence": [
+        {
+          "quote": "My last thought before the darkness claimed me was a wish—a desperate, furious wish that I could do things differently. That I could make them all pay for what they had done to me.",
+          "chapter": "Chapter 1",
+          "verified": true
+        },
+        {
+          "quote": "\"So the problem was being mated to Dominic,\" I whispered. \"Then this time, I'll change that entirely.\"",
+          "chapter": "Chapter 2",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "hook_density": {
+      "score": 8,
+      "rationale": "Every provided opening chapter concludes on a high-friction turning point that propels the listener into the next episode. The sequence moves from a dramatic rebirth awakening to public errand rejection, an explicit denial of the dance invitation, and Dominic physically cornering Ellie in the hallway.",
+      "evidence": [
+        {
+          "quote": "When I reached Marcus, I held out the card and shoved it back into his hand. \"Not today.”",
+          "chapter": "Chapter 2",
+          "verified": true
+        },
+        {
+          "quote": "Dominic's confident expression faltered, confusion flickering across his features as if he couldn't quite process what he'd just heard.",
+          "chapter": "Chapter 3",
+          "verified": true
+        },
+        {
+          "quote": "\"Where do you think you're going?\" Dominic's voice was low and dangerous.",
+          "chapter": "Chapter 4",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "early_arc_shape": {
+      "score": 7,
+      "rationale": "The narrative executes a rapid, escalating build across the opening chapters from intimate tragedy to escalating social reversals. Each chapter raises the interpersonal stakes and publicly shatters the established hierarchy, forcing the aloof male lead out of his complacency.",
+      "evidence": [
+        {
+          "quote": "Whispers erupted around us like wildfire. I could hear fragments of shocked conversations rippling through the crowd.",
+          "chapter": "Chapter 3",
+          "verified": true
+        },
+        {
+          "quote": "I started walking briskly down the hallway, trying to escape before I had to witness their sweet moment together. I'd barely made it three steps when a strong hand grabbed my arm.",
+          "chapter": "Chapter 4",
+          "verified": true
+        }
+      ],
+      "confidence": "medium",
+      "unevidenced": false
+    },
+    "engine_durability": {
+      "score": 6,
+      "rationale": "Because middle chapters were not provided, engine durability is inferred from the setup and synopsis. The multi-layered tension—avoiding the sacred bond, unraveling the true context of the past recording, and confronting political assassins—provides solid narrative runway, though rebirth high school revenge risks repeating the same misunderstanding beats if not expanded into broader pack warfare.",
+      "evidence": [
+        {
+          "quote": "Even after we found out we were fated mates at the mating ball when we turned eighteen, his reaction had been disappointment.",
+          "chapter": "Chapter 1",
+          "verified": true
+        },
+        {
+          "quote": "I would skip the mating ceremony entirely. Find some excuse not to attend. Without the ceremony, without that midnight moment under the full moon, maybe the bond wouldn't form at all.",
+          "chapter": "Chapter 4",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "end_motivation": {
+      "score": 5,
+      "rationale": "Because late chapters were not provided, end-game motivation is inferred strictly from early setup. Resolving the assassination conspiracy, unmasking Vivian's deceit, and saving Ellie's mother provide clear targets, but there is a risk the finale defaults to standard mate reconciliation without a high-stakes external climax.",
+      "evidence": [
+        {
+          "quote": "The assassin was after Dominic. Dominic was about to be crowned the Alpha King, but he had made more than a few enemies over the last few years.",
+          "chapter": "Chapter 1",
+          "verified": true
+        },
+        {
+          "quote": "“Mother objected, naturally, to my coronation. Threw a big fit about it, started screaming and throwing things. Dominic had her arrested for it.”",
+          "chapter": "Chapter 1",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "romance_tension": {
+      "score": 7,
+      "rationale": "The dynamic subverts standard pining into cold detachment colliding with sudden male possessiveness, which creates strong romantic spark. Dominic's smug entitlement immediately fractures under Ellie's apathy, producing an addictive push-pull that audio listeners love.",
+      "evidence": [
+        {
+          "quote": "I watched as Dominic's gaze swept the courtyard and landed on me. His expression shifted to one of expectation, like he was waiting for me to come running over like a faithful dog.",
+          "chapter": "Chapter 2",
+          "verified": true
+        },
+        {
+          "quote": "\"Where do you think you're going?\" Dominic's voice was low and dangerous.",
+          "chapter": "Chapter 4",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "audio_adaptability": {
+      "score": 8,
+      "rationale": "The prose is dialogue-forward, emotionally direct, and free of complex visual systems or disorienting POV switches. Staged cleanly in self-contained social spaces like bedrooms, courtyards, and classrooms, the text adapts into serialized audio episodes with minimal rewrites.",
+      "evidence": [
+        {
+          "quote": "\"Coffee run, Ellie!\" he called. \"The usual for everyone.\" I stared at the card, memories flooding back.",
+          "chapter": "Chapter 2",
+          "verified": true
+        },
+        {
+          "quote": "I slipped the gift box back into my bag and zipped it closed with deliberate slowness, making sure everyone could see exactly what I was doing.",
+          "chapter": "Chapter 3",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "us_market_fit": {
+      "score": 8,
+      "rationale": "The premise hits the top-performing tropes of the US werewolf romantasy segment: fated mates, rebirth second chance, scheming stepsister, and a brooding Alpha. The English prose is natural and modern, fitting platform listener expectations cleanly.",
+      "evidence": [
+        {
+          "quote": "Eighteen, again. I had time. Time to change everything before it all fell apart, and I wouldn't waste this precious second chance.",
+          "chapter": "Chapter 2",
+          "verified": true
+        },
+        {
+          "quote": "The day when eighteen-year-olds gathered under the full moon to find their fated mates and secure their futures.",
+          "chapter": "Chapter 3",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    }
+  },
+  "contentGate": {
+    "flagged": false,
+    "type": "",
+    "note": "",
+    "evidence": [],
+    "judgeFlagged": false,
+    "readerFlags": []
+  },
+  "hookMetrics": {
+    "chaptersLogged": 4,
+    "strongHookEndings": 4,
+    "averageHookStrength": 2.5
+  },
+  "lengthEstimate": {
+    "totalChapters": 550,
+    "avgWordsPerChapter": 1366,
+    "estimatedTotalWords": 751300,
+    "estimatedAudioHours": 83.5
+  },
+  "quoteCheck": {
+    "total": 17,
+    "verified": 17
+  },
+  "judge": {
+    "opening_promise_statement": "After dying poisoned and betrayed while her cold mate crowned her stepsister, Ellie is reborn at eighteen determined to reject their fated bond and reclaim her power.",
+    "central_engine": "Ellie's proactive campaign to avoid the mate ceremony and detach from Dominic repeatedly clashes with Dominic's escalating obsession over losing her devotion, while an underlying assassination conspiracy and stepfamily rivalry threaten the pack.",
+    "strengths": [
+      "High-satisfaction reversal beats: Ellie refusing the coffee run and publicly announcing the ceremony invitation is not for Dominic deliver immediate episodic payoff.",
+      "Proven commercial trope cocktail tailored for US romantasy audiences (fated mates, second chance, rejected mate energy, evil stepsister).",
+      "Clean, dialogue-driven pacing that stages public confrontations naturally suited for episodic audio hooks."
+    ],
+    "risks": [
+      "Potential middle-engine drag if the central conflict relies purely on prolonged misunderstanding regarding the past life recording without fresh external stakes.",
+      "The high school pack academy setting risks feeling too juvenile if darker adult conflicts like assassination plots and pack politics do not emerge soon."
+    ],
+    "red_flags": [],
+    "one_line_pitch": "Reborn at eighteen after dying betrayed by her mate and stepsister, a wolf refuses to be the fool twice—only for her cold Alpha to become obsessed the moment she walks away.",
+    "mainWeakness": "The conflict relies heavily on a single past-life misunderstanding that risks becoming repetitive and frustrating over a long serialized middle.",
+    "conditionsForAdaptation": "The adaptation must rapidly expand external pack stakes—such as the assassin conspiracy and political power plays—once the initial high school mating ceremony arc concludes, preventing the romance from getting bogged down in repetitive emotional standoff beats. Audio scripting should ensure distinct sound design for telepathic wolf links and sharp vocal isolation for intense micro-cliffhangers.",
+    "human_check_questions": [
+      "Do middle chapters introduce tangible external pack antagonists and political friction, or does the plot loop endlessly on Dominic feeling confused by Ellie's coldness?",
+      "How quickly is the truth behind the past-life recording revealed, and does its revelation give way to a fresh, compelling conflict engine?",
+      "Does the dynamic between Ellie and Dominic develop genuine romantic chemistry once the initial rejection shock wears off?"
+    ]
+  },
+  "myCall": "",
+  "myReason": "",
+  "readerLogs": {
+    "opening": {
+      "chapters": [
+        {
+          "chapter": "Chapter 1",
+          "summary": "Dying from a poisoned assassin blade, Ellie is taunted by her stepsister Vivian who flaunts the Luna crown and a recording of Dominic choosing her, but after dying, Ellie suddenly wakes up in her teenage bedroom.",
+          "open_question": "How did Ellie return to the past, and will she be able to alter the fate that led to her death and mother's arrest?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "An alarm clock. Shrill and insistent. I gasped and opened my eyes to see sunlight streaming through familiar windows. I was…back in my childhood home.",
+          "romance_beat": "Betrayal and bitter heartbreak as Ellie discovers her fated mate Dominic preferred Vivian all along.",
+          "audio_concerns": "Layered audio needed for the dying sequence: heavy breathing, filtered playback of the recording device, and overlapping frantic voices fading into an alarm clock chime.",
+          "ages": [
+            "when we turned eighteen"
+          ],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 2",
+          "summary": "Reborn at eighteen, Ellie brushes off Vivian's faux sweetness at home and walks to school alone, shocking everyone in the courtyard by refusing to run a coffee errand for Dominic's entourage.",
+          "open_question": "How will Dominic and his inner circle react to Ellie's sudden refusal to serve them?",
+          "ending_type": "reversal",
+          "end_hook_strength": 2,
+          "ending_quote": "When I reached Marcus, I held out the card and shoved it back into his hand. \"Not today.”",
+          "romance_beat": "Decisive rejection of past pining as Ellie detaches completely from her former mate.",
+          "audio_concerns": "Telepathic wolf communication needs distinct vocal processing (e.g., subtle reverb or echo) to differentiate it from spoken dialogue.",
+          "ages": [
+            "Eighteen, again.",
+            "my eyes held knowledge they shouldn't have at eighteen.",
+            "At eighteen, he commanded attention with his dark hair and blue eyes."
+          ],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 3",
+          "summary": "Vivian steps in to cover the coffee run while Ellie attends class and conceals her handmade mating ceremony invitation, publicly announcing it is not meant for Dominic when confronted.",
+          "open_question": "Who will Dominic and the class assume Ellie's invitation is for now that she has publicly rejected him?",
+          "ending_type": "reversal",
+          "end_hook_strength": 2,
+          "ending_quote": "Dominic's confident expression faltered, confusion flickering across his features as if he couldn't quite process what he'd just heard.",
+          "romance_beat": "Public subversion of the male lead's smug entitlement, cracking his calm exterior.",
+          "audio_concerns": "Classroom murmur sound design must remain subdued under dialogue so side whispers do not obscure the primary exchange.",
+          "ages": [
+            "Eighteen years old.",
+            "The day when eighteen-year-olds gathered under the full moon to find their fated mates and secure their futures."
+          ],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 4",
+          "summary": "Vivian botches the coffee orders but receives Dominic's leniency and prepares to give him a dance invitation, but as Ellie attempts to slip away unnoticed, Dominic physically grabs her arm to stop her.",
+          "open_question": "Why is Dominic grabbing Ellie instead of accepting Vivian's invitation?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "\"Where do you think you're going?\" Dominic's voice was low and dangerous.",
+          "romance_beat": "Physical possessiveness and sudden confrontation from the male lead.",
+          "audio_concerns": "The transition from a noisy, crowded hallway to Dominic's low, dangerous whisper requires crisp vocal isolation and sudden ambient dampening.",
+          "ages": [],
+          "contentFlags": [],
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Can Ellie successfully sever her connection to Dominic and prevent her past-life tragedy, or does Dominic's unexpected reaction signal that the past was not what it seemed?",
+      "open_threads": [
+        "The true motives behind Dominic's past behavior and the authenticity of Vivian's audio recording.",
+        "Ellie's plan to avoid the upcoming mating ceremony to prevent the bond from forming.",
+        "The identity of the assassin who attacked Dominic and poisoned Ellie in her previous life.",
+        "How Vivian will react now that Ellie refuses to play the compliant sister."
+      ],
+      "pacing_notes": "The opening executes a rapid transition from high-stakes deathbed betrayal directly into high school rebirth within two chapters. The pacing is efficient and serialized, providing clear social reversals in each scene (the coffee refusal, the hidden invitation, and Dominic intercepting her exit) which maintain strong momentum for short episodic listening."
+    }
+  },
+  "usage": [
+    {
+      "step": "reader:opening",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 7874,
+      "output_tokens": 1180
+    },
+    {
+      "step": "judge",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 10727,
+      "output_tokens": 2204
+    }
+  ]
+}

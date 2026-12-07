@@ -1,0 +1,509 @@
+{
+  "id": "1791789148499-rejecting-the-alpha",
+  "createdAt": "2026-10-12T07:12:28.499Z",
+  "provider": "Gemini (free tier)",
+  "model": "gemini-3.8-flash",
+  "durationSec": 127,
+  "input": {
+    "title": "Rejecting the Alpha",
+    "platform": "Wattpad — https://www.wattpad.com/187450452-rejecting-the-alpha",
+    "genre": "Werewolf, rejected mate, rival packs, enemies to lovers",
+    "totalChapters": "43 + prologue + epilogue",
+    "synopsis": "Jasmine Davis, the sarcastic daughter of a pack's second-in-command, discovers her fated mate is Parker Mason, the ruthless Alpha of the rival Lunar Shadow pack. She rejects him: \"I, Jasmine Davis, reject you Alpha Parker Mason, as my mate.\"",
+    "middleLabel": "",
+    "endingLabel": "",
+    "sectionsProvided": [
+      "opening",
+      "middle",
+      "ending"
+    ],
+    "wordCounts": {
+      "opening": 20638,
+      "middle": 12488,
+      "ending": 12056
+    }
+  },
+  "weightedScore": 47,
+  "decision": "KILL",
+  "failedGates": [
+    "Can't last: story engine won't sustain 100+ hours"
+  ],
+  "scores": {
+    "opening_promise": {
+      "score": 7,
+      "rationale": "The premise lands with complete clarity by the end of Chapter 2 when ruthless Alpha Parker reveals he is Jasmine's fated mate and demands her as his price for the pack alliance. Jasmine immediately defies him, establishing a clear rejected-mate and enemies-to-lovers dynamic. While the emotional wound driving Jasmine's refusal is kept vague until later, the core conflict is established swiftly.",
+      "evidence": [
+        {
+          "quote": "\"Mate\" my wolf growled. My eyes went wide with horror. Alpha Parker is my mate? I immediately shot my gaze to the ground. This can't be happening.",
+          "chapter": "Chapter 2",
+          "verified": true
+        },
+        {
+          "quote": "\"I want and I will take Jasmine back to my pack with me\" Parker replied with his eyes narrowed.",
+          "chapter": "Chapter 3",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "hook_density": {
+      "score": 5,
+      "rationale": "Only about half of the first ten chapters end on genuine narrative hooks or romantic escalations that would force a coin unlock. Strong cliffhangers occur in Chapter 2 with Parker's ultimatum and Chapter 3 with Parker catching Jasmine cuddled with Anthony, but several subsequent chapters trail off into soft resolutions and bedtime routines. Chapter 4 closes flatly on getting dressed, Chapter 8 on falling asleep, and Chapter 10 on standing alone in a guest bedroom.",
+      "evidence": [
+        {
+          "quote": "Both of us turned our heads to see a livid Alpha Parker.",
+          "chapter": "Chapter 3",
+          "verified": true
+        },
+        {
+          "quote": "I thanked her and got dressed before I followed her back to our own house.",
+          "chapter": "Chapter 4",
+          "verified": true
+        },
+        {
+          "quote": "And with that both Jonas and Zander left leaving me all alone in this unfamiliar house.",
+          "chapter": "Chapter 10",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "early_arc_shape": {
+      "score": 6,
+      "rationale": "The first ten chapters provide a recognizable rising shape: the arrival of the rival pack in Chapter 2, the forced arrangement in Chapter 3, and Jasmine's physical relocation to Parker's estate by Chapter 10. However, the narrative sags across chapters 4 through 6 with repetitive beats where Parker corners Jasmine, demands modesty, and Jasmine storms off. The arc functions adequately as an opening act but lacks a dynamic midpoint twist.",
+      "evidence": [
+        {
+          "quote": "\"You are going to my pack with me.\" His voice got lower and more intimidating, \"And if you do not cooperate and be a good girl, I will not take part in the deal",
+          "chapter": "Chapter 3",
+          "verified": true
+        },
+        {
+          "quote": "The house was surrounded by trees and was off by itself away from everyone else, in solitude. Usually the Alpha's house is near the pack house with the Beta and Delta.",
+          "chapter": "Chapter 10",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "engine_durability": {
+      "score": 2,
+      "rationale": "The source material totals only 43 chapters (roughly 10.8 hours of audio), making it drastically insufficient for Pocket FM's 100-200 hour requirement without an almost complete narrative rewrite. Furthermore, the central dramatic question resolves completely by Chapter 42, where all villains are killed and the mating bond is finalized and marked. The middle relies on repetitive cycles of jealousy, assault rescues, and teasing rather than generating expansive multi-arc conflicts.",
+      "evidence": [
+        {
+          "quote": "I thought that after I rejected you, you wouldn't be so cruel to me and maybe you would realize how you've been treating me.",
+          "chapter": "Chapter 21",
+          "verified": true
+        },
+        {
+          "quote": "\"I love you,\" he murmured, his voice soft and barely above a whisper. I smiled up at him and cupped his face. \"I love you, too.\"",
+          "chapter": "Chapter 42",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "end_motivation": {
+      "score": 3,
+      "rationale": "The endgame offers minimal retention motivation because the primary conflicts are abruptly dispatched in Chapter 41, where Darius is killed instantly by divine intervention and Jared is easily stabbed. Chapters 42 and 43 devolve into low-stakes domestic slice-of-life and explicit romance with no active jeopardy. The epilogue bolts on a brand-new prophecy about an unborn daughter, but this functions as an unearned sequel hook rather than a payoff for the book's core story.",
+      "evidence": [
+        {
+          "quote": "She reached her hand out and touched Darius's heart. My jaw dropped as I watched Darius fall to the ground. Dead.",
+          "chapter": "Chapter 41",
+          "verified": true
+        },
+        {
+          "quote": "She will be the one to stop the war that is coming. Creatures stronger than the Rogue King will be after her.",
+          "chapter": "Epilogue",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "romance_tension": {
+      "score": 6,
+      "rationale": "The push-pull dynamic between Jasmine's rebellious resistance and Parker's domineering possessiveness delivers consistent heat and banter. High-tension erotic encounters like the woods chase in Chapter 8 and the hallway foreplay in Chapter 23 create strong micro-spikes. However, the tension becomes emotionally redundant because Jasmine's inner wolf immediately surrenders while her conscious mind repeats the exact same defensive objections.",
+      "evidence": [
+        {
+          "quote": "\"Only I get to see you like that, no other male can or else I will kill them. You are mine, little mate, Whether you like it or not.\"",
+          "chapter": "Chapter 6",
+          "verified": true
+        },
+        {
+          "quote": "\"You are only mine,\" he growled out, his voice low and dangerous. I shivered at our close proximity before ducking under his arm and escaping to another room.",
+          "chapter": "Chapter 22",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "audio_adaptability": {
+      "score": 4,
+      "rationale": "The text suffers from serious adaptation friction due to visual formatting, copyright risks, and fourth-wall breaks. Multiple chapters feature verbatim text-message timestamps, quoted pop music lyrics (Pitbull, Twenty One Pilots, Panic! At The Disco), and references to pop-culture brands (Teen Wolf, Big Bang Theory, Wattpad). Additionally, Chapter 40 abruptly fragments into alternating POV sections that would disorient audio listeners without substantial script doctoring.",
+      "evidence": [
+        {
+          "quote": "Sarina -7:46 PM Hey, girl! What's up? Anthony -8:20 PM I guess I'll see you at the dinner ;)",
+          "chapter": "Chapter 1",
+          "verified": true
+        },
+        {
+          "quote": "I decided to read some Wattpad so I pull my phone out and start reading the story Forever Mine, I suggest reading it, it's really good.",
+          "chapter": "Chapter 10",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "us_market_fit": {
+      "score": 7,
+      "rationale": "The novel aligns firmly with dominant US werewolf romantasy trends, featuring popular tropes such as fated mates, rejected Alpha, possessive antiheroes, and rival pack alliances. The English prose is natural and colloquial, fitting typical Wattpad-to-audio consumer tastes. However, intense depictions of physical restraint, wrist bruising, and near-sexual assault will require content gating and careful framing for platform standards.",
+      "evidence": [
+        {
+          "quote": "Power radiated off of it but something seemed different and unusual as I stared at it.",
+          "chapter": "Chapter 2",
+          "verified": true
+        },
+        {
+          "quote": "\"If you don't stop resisting, I swear to Goddess I will strip you down right here and take you in every position till you could not walk at all",
+          "chapter": "Chapter 5",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    }
+  },
+  "hookMetrics": {
+    "chaptersLogged": 10,
+    "strongHookEndings": 7,
+    "averageHookStrength": 1.9
+  },
+  "lengthEstimate": {
+    "totalChapters": 43,
+    "avgWordsPerChapter": 2259,
+    "estimatedTotalWords": 97137,
+    "estimatedAudioHours": 10.8
+  },
+  "quoteCheck": {
+    "total": 17,
+    "verified": 17
+  },
+  "judge": {
+    "opening_promise_statement": "A defiant Beta's daughter rejects the ruthless rival Alpha claiming her as his prize, forcing a high-stakes battle of wills between her fear of vulnerability and their all-consuming mate bond.",
+    "central_engine": "The push-pull dynamic between Jasmine's trauma-driven refusal to submit and Parker's aggressive possessiveness, which exhausts itself in under 45 chapters once the bond is consummated and all rivals are killed.",
+    "strengths": [
+      "High-heat erotic tension and territorial jealousy deliver immediate micro-spikes tailored to the core werewolf listener base.",
+      "Fast-acting inciting incident establishes the central couple and forced-proximity stakes by Chapter 2.",
+      "Prototypical commercial romantasy tropes that resonate heavily with US paranormal romance audiences."
+    ],
+    "risks": [
+      "Critically insufficient source length (43 chapters / ~11 audio hours) creates an insurmountable gap for Pocket FM's 100-200 hour serialized show format.",
+      "Severe narrative collapse in the finale, where major antagonists are discarded abruptly via deus ex machina (Moon Goddess heart touch) and the story pivots to domestic fluff.",
+      "Repetitive, cyclical relationship conflict where the male lead repeatedly corners the heroine over her clothing choices and male friends without real emotional evolution."
+    ],
+    "red_flags": [
+      "Extensive inclusion of copyrighted song lyrics (Twenty One Pilots, Pitbull, Panic! At The Disco) requiring legal scrub.",
+      "Depictions of sexual assault with silver ropes and physical boundary violations (bruised wrists from Alpha restraint) requiring sensitivity and platform guidelines review.",
+      "Fourth-wall and meta references (reading Wattpad stories on-page, Teen Wolf, Spongebob) that break audio immersion."
+    ],
+    "one_line_pitch": "Traded to the feared Alpha of a rival pack as the price of an alliance, a fierce she-wolf rejects the bond—only to find that running from a ruthless mate is deadlier than surrendering to him.",
+    "one_line_kill_reason": "At only 43 chapters (~11 hours of audio) and with its core conflicts fully wrapped by Chapter 42, the novel lacks the story engine durability and volume required for a 1,000-episode serialized audio adaptation.",
+    "decision_explanation": "Rejecting the Alpha is a PASS. While the opening delivers solid rejected-mate tropes and high-heat chemistry that fit US commercial appetites, the underlying architecture cannot support serialized audio monetization. At roughly 97,000 words, the entire novel wraps up in about 11 hours, ending its central conflict completely before a Pocket FM show would even exit its introductory arc. The middle is highly repetitive, villains are eliminated via unsatisfying deus ex machina, and the script would require massive restructuring to remove pop-culture references, copyrighted lyrics, and text formats.",
+    "human_check_questions": [
+      "Does the author have a published sequel series expanding the Moon Goddess prophecy introduced in the epilogue that could supply the missing 80+ hours of narrative material?",
+      "How heavily must the abusive physical restraint beats (bruising wrists, silver rope assault) be softened during script adaptation to comply with platform trust and safety policies?",
+      "Will licensing clearance be required or can an adapter simply strip out all pop-song lyrics and meta TV show mentions without disrupting scene pacing?"
+    ]
+  },
+  "readerLogs": {
+    "opening": {
+      "chapters": [
+        {
+          "chapter": "Prologue",
+          "summary": "Alpha Bryan announces an impending alliance visit from the ruthless Alpha Parker, after which Jasmine shifts for a run, flirts casually with Delta's son Anthony, and gets caught arriving home past curfew by her furious mother.",
+          "open_question": "How will Jasmine handle her mother's wrath, and what does ruthless Alpha Parker actually want from the alliance?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 1,
+          "ending_quote": "\"And what's your excuse, young lady?\" My mom asked me while she crossed her arms over her chest.",
+          "romance_beat": "Anthony establishes unreciprocated, playful flirtation; Alpha Parker is introduced as a feared, ruthless figure.",
+          "audio_concerns": "Direct internal wolf-dialogue banter ('Finally, you've decided to shift') requires distinct vocal processing/effects to separate internal wolf speech from normal narration.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 1",
+          "summary": "After an awkward family dinner discussing Andrew's crush, Jasmine learns she must attend a formal dinner with Alpha Parker, dresses up with help from Sarina, and prepares to welcome the Lunar Shadow Pack.",
+          "open_question": "What will happen when Jasmine meets the terrifying Alpha Parker face-to-face?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "My eyes widened when they settled on an extremely large firewood brown colored wolf.",
+          "romance_beat": "Jasmine feels an unexplainable physical pull and an intoxicating scent (firewood, pine, cologne) before even seeing the Alpha's human form.",
+          "audio_concerns": "A text-message sequence between Jasmine, Sarina, and Anthony reads out timestamps and text formatting ('Sarina -7:46 PM'), which sounds clunky if read verbatim in audio.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 2",
+          "summary": "Alpha Parker shifts, reveals himself as Jasmine's fated mate, and shocks the pack by naming Jasmine as his sole price for the alliance deal during dinner.",
+          "open_question": "Will Jasmine and her pack accept Parker's brazen demand to take her away?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "\"Jasmine.\"",
+          "romance_beat": "Fated mates reveal: Parker and Jasmine lock eyes and recognize the bond; Parker displays intense jealousy over Anthony touching her thigh.",
+          "audio_concerns": "Mind-link dialogue between Jasmine and her father needs distinct audio staging from audible conversation.",
+          "ending_quote_verified": false
+        },
+        {
+          "chapter": "Chapter 3",
+          "summary": "Jasmine refuses Parker's claim and flees home, but Parker tracks her down to corner and threaten her with the pack's alliance, only for Parker to later catch Jasmine asleep on Anthony's lap.",
+          "open_question": "How violently will Parker react to finding Jasmine cuddled up with Anthony on the couch?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "Both of us turned our heads to see a livid Alpha Parker.",
+          "romance_beat": "Forced proximity and dominance: Parker pins Jasmine against the couch and scents her neck, while Jasmine is caught between wolf attraction and conscious resistance.",
+          "audio_concerns": "Overlapping internal wolf reactions, phone calls, and sudden spatial shifts need tight narrating pacing to keep the physical blocking clear.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 4",
+          "summary": "After shoving Parker away from Anthony and sparring in the kitchen, Jasmine goes running in the woods where Parker chases her down, orders her to shift, and warns her not to run from him again.",
+          "open_question": "Will Jasmine continue to openly defy Parker's orders despite his threats of punishment?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "I thanked her and got dressed before I followed her back to our own house.",
+          "romance_beat": "Predatory chase and physical dominance in the woods; Parker forces her into human form and threatens pleasurable punishment.",
+          "audio_concerns": "A character is naked in wolf/human shifting transitions; narration relies on visual descriptions of nudity that need clear vocal delivery to maintain tension.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 5",
+          "summary": "Dressed as Catwoman for Halloween, Jasmine dances with Anthony at the pack party until Parker corners her, threatening sexual punishment until she breaks down crying over past trauma.",
+          "open_question": "What is the secret trauma from Jasmine's past that made her break down in front of Parker?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 2,
+          "ending_quote": "And I was relieved that I wasn't stopped.",
+          "romance_beat": "Intense possessive aggression from Parker met with Jasmine's emotional vulnerability and fear of repeating past relationship trauma.",
+          "audio_concerns": "Loud background party noise, dancing beats, and singing lyrics ('Timber' by Pitbull/Kesha) may present licensing or audio-mix issues.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 6",
+          "summary": "Jasmine confides in her sister about her ex Kyan, agrees to attend the multi-pack Mating Bond event with Anthony, but gets confronted in her kitchen by a shirtless, possessive Parker who demands to accompany her.",
+          "open_question": "What caused the mysterious scars and scratch marks on Parker's back, and what will happen when he attends the Mating Bond with her?",
+          "ending_type": "revelation",
+          "end_hook_strength": 2,
+          "ending_quote": "I couldn't help but wonder what those tattoos mean and where the scars came from.",
+          "romance_beat": "Territorial jealousy; Parker asserts that only he is allowed to see Jasmine's body and pins her wrists against the counter.",
+          "audio_concerns": "Self-referential casual dialogue referencing commercial brands (Nutella, Netflix, Heath bar, Big Bang Theory) requires natural, seamless delivery to not break immersion.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 7",
+          "summary": "Parker drives an aroused, tense Jasmine to the Thunder Creek Mating Bond party, where she signs up for the 'Hide-&-Hunt' forest game, climbs a tree with a stranger named Winter, and gets tracked down by Parker's growl.",
+          "open_question": "Can Jasmine escape Parker during the hunt, or will he capture and claim her in the forest?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "I think this Big Bad Wolf needs a little chase.",
+          "romance_beat": "Mutual scenting and car tension where Parker must pull over due to Jasmine's arousal; Parker tracks Jasmine as his target prey in the hunt.",
+          "audio_concerns": "A car sequence filled with internal dialogue ('Pizza rolls?') and werewolf scent lore needs expressive comedic and sensual voice shifts.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 8",
+          "summary": "Parker corners Jasmine against a tree during the hunt, but when he tries to claim her, she seduces and arouses him to gain the upper hand before walking away, later finding an anonymous red rose on her pillow at home.",
+          "open_question": "Who placed the single red rose on Jasmine's pillow while she was out?",
+          "ending_type": "revelation",
+          "end_hook_strength": 2,
+          "ending_quote": "My eyes closed and I fell into a deep sleep.",
+          "romance_beat": "Erotic power reversal: Jasmine kisses and nips Parker's neck and ear, eliciting moans from the ruthless Alpha before abandoning him aroused.",
+          "audio_concerns": "Sensual kissing, heavy breathing, and erotic wolf purring sounds require intimate, controlled mic work to avoid coming across as harsh or jarring.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 9",
+          "summary": "While Anthony and Sarina help Jasmine pack, Anthony hints at deeper feelings for her; later at the pond, Jasmine spots a frightened mystery rogue girl before Parker arrives to sit silently with her.",
+          "open_question": "Who was the mysterious blue-eyed rogue girl at the pond, and what does her presence foreshadow?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "I turned my attention back to the pond and continued to stare again back to my original thoughts.",
+          "romance_beat": "A brief moment of quiet, non-confrontational companionship between Jasmine and Parker beside the pond; Anthony pining over Jasmine.",
+          "audio_concerns": "Quoting pop songs ('Stressed Out' by Twenty One Pilots) directly in the text creates adaptation and copyright hurdles for audio scripts.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 10",
+          "summary": "Jasmine bids an emotional farewell to her family and friends, travels with Parker and his men to the isolated Lunar Shadow pack territory, and is escorted to a luxurious guest room featuring a painting of a rose.",
+          "open_question": "Why is Parker's house completely isolated from the pack, and how will Jasmine survive living under the roof of the feared Alpha?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "And with that both Jonas and Zander left leaving me all alone in this unfamiliar house.",
+          "romance_beat": "Reluctant acceptance of mate reality as Jasmine arrives at Parker's estate, treated respectfully as 'Luna' by Parker's subordinates despite Parker keeping his distance.",
+          "audio_concerns": "Meta-reference breaking fourth wall where Jasmine mentions reading another Wattpad novel on her phone ('read some Wattpad so I pull my phone out and start reading the story Forever Mine') disrupts narrative credibility and should be adapted out.",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Can Jasmine resist the consuming mate bond and preserve her independence against ruthless Alpha Parker, or will her buried trauma and growing physical pull force her to submit to him as Luna?",
+      "open_threads": [
+        "What is the exact traumatic history with Jasmine's ex-boyfriend Kyan that made her terrified of being hurt or claimed?",
+        "What are the origins and meanings of Parker's prominent back scars and tattoos (scratch marks and crescent moon with an unseen word)?",
+        "Who left the mysterious red rose on Jasmine's pillow in Chapter 8, and is it tied to the hand-painted rose in her new bedroom?",
+        "Who was the fearful blue-eyed girl/rogue spotted lurking near the pond territory border?",
+        "How will Anthony deal with losing Jasmine to Parker, given his veiled declarations of affection?",
+        "Are the terrifying rumors of Parker torturing rogues and abusing rule-breakers true, and will Jasmine witness them?"
+      ],
+      "pacing_notes": "The opening chapters move rapidly into the core hook, with the mate bond dropping in Chapter 2 and the forced-proximity demand resolving by Chapter 10 when she relocates. However, chapters 4 through 6 repeat similar beats of Parker cornering Jasmine, scolding her clothing, and asserting dominance before she storms off. The cliffhangers in chapters 2 and 3 are potent monetization drivers, whereas chapters 9 and 10 taper off into slower slice-of-life farewells and exposition. Adapting for audio will require streamlining pop-culture references (Big Bang Theory, Kesha, Twenty One Pilots, Wattpad plugs) to maintain genre immersion."
+    },
+    "middle": {
+      "chapters": [
+        {
+          "chapter": "Chapter 20",
+          "summary": "After overhearing Parker passionately moaning her name at night, Jasmine confronts him at breakfast about treating her like an object rather than a mate, then leaves a note and slips away to visit her home pack.",
+          "open_question": "How will Parker react to Jasmine leaving for her old pack after her emotional outburst?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "When I was done, I left a note on the counter so Parker doesn't decide to kill me. I exited my house and went into the forest.",
+          "romance_beat": "Erotic voyeurism turns into intense physical proximity at breakfast, culminating in Jasmine breaking down over feeling used solely for sex.",
+          "audio_concerns": "Narration of text message headers with timestamps ('Anthony -2 days ago', 'Anthony -Yesterday at 3:47 A.M.') sounds clunky when read verbatim and requires smooth audio adaptation.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 21",
+          "summary": "Jasmine visits her pack friends and learns Anthony views her as his potential second chance at a mate; upon returning, Parker violently grips her wrists in a jealous rage over Anthony's scent until she cries from the pain.",
+          "open_question": "Will Parker recognize the damage his aggressive jealousy causes and reveal his own hidden past to Jasmine?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 2,
+          "ending_quote": "Make sure you jérk off to someone other than me,\" I said before turning and headed up the stairs not waiting for his response.",
+          "romance_beat": "A love triangle develops through Anthony's tender confession, contrasted sharply against Parker's dark, boundary-crossing jealousy and physical restraint.",
+          "audio_concerns": "Mind-link voiceovers and internal wolf communication need clear acoustic filtering to avoid confusing listeners during spoken dialogue.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 22",
+          "summary": "Parker regrets bruising Jasmine, while his sister Peyton arrives, befriends Jasmine, and drags her to a pack party where a fiercely possessive Parker corners Jasmine against a counter and declares she is his alone.",
+          "open_question": "Will Jasmine be able to resist Parker's overwhelming possessiveness at the party?",
+          "ending_type": "romantic_spike",
+          "end_hook_strength": 2,
+          "ending_quote": "You are only mine,\" he growled out, his voice low and dangerous. I shivered at our close proximity before ducking under his arm and escaping to another room.",
+          "romance_beat": "Forced lap-sitting in the car shifts into public dominance as Parker drinks her alcohol shots and aggressively traps her against the bar.",
+          "audio_concerns": "Sudden POV change to Parker at the opening requires a distinct vocal cue or narrator shift to prevent listener disorientation.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 23",
+          "summary": "Jasmine is ambushed and sexually assaulted by her abusive ex Kyan with silver ropes until Parker brutally beats him to a pulp, after which Jasmine teases Parker with sensual dancing and hallway heavy petting before retreating behind a locked door.",
+          "open_question": "How will the fallout of Kyan's assault and Parker's violent intervention reshape their fragile dynamic?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 2,
+          "ending_quote": "My thoughts wandered to what happened between Parker and I. I frowned at the way my body reacted to Parker's touch. It isn't going to be so easy to avoid him. Fate always finds its way.",
+          "romance_beat": "Protective rescue leads into erotic retaliation as Jasmine grinds on Parker to provoke him, ending in heavy hallway foreplay before she shuts him out.",
+          "audio_concerns": "Triggering depiction of physical and sexual assault (gagging, silver rope burning, unwanted groping) followed immediately by erotic grinding demands careful voice acting and sensitive volume control.",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Can Jasmine protect her trauma-driven independence against Parker's domineering possessiveness, or will external threats and irresistible mate bonds force her to surrender?",
+      "open_threads": [
+        "Kyan's fate and retribution after Parker beat him unconscious in the hallway",
+        "Parker's unrevealed traumatic past and whether he will explain it to Jasmine",
+        "Anthony's romantic longing and his belief that Jasmine could be his second-chance mate",
+        "Jasmine's upcoming 19th birthday and how Parker plans to celebrate or claim her"
+      ],
+      "pacing_notes": "The narrative oscillates rapidly between dark domestic tension, violent trauma/assault, and high-heat erotic banter. While the whiplash between severe distress and playful sexual teasing is jarring, the constant forward propulsion of territorial jealousy and physical encounters provides strong micro-hooks suitable for serialized coin-drop listening."
+    },
+    "ending": {
+      "chapters": [
+        {
+          "chapter": "Chapter 40",
+          "summary": "Parker tracks Jasmine's sudden heat scent to the rogue compound and rescues her in the dark just as Darius is attempting to claim her.",
+          "open_question": "How will Parker and Jasmine fight their way out of the rogue stronghold while she is in heat and surrounded by enemies?",
+          "ending_type": "romantic_spike",
+          "end_hook_strength": 2,
+          "ending_quote": "\"I missed you so much,\" his voice was barely audible, but I somehow managed to hear it. \"I missed you, too,\" I whispered back.",
+          "romance_beat": "Relief and physical reunion as Parker pulls Jasmine away from danger and kisses her passionately in the dark.",
+          "audio_concerns": "Rapid alternating between Parker's and Jasmine's perspectives within short snippets requires distinct narration cues or voice changes.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 41",
+          "summary": "Kyle kills Kyan, the Moon Goddess manifests to strike Darius dead and halt Jasmine's heat, and Jasmine fatally stabs Parker's vengeful father Jared before they escape.",
+          "open_question": "What is the true meaning of the Moon Goddess's prophecy regarding Jasmine and Parker's firstborn child?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "And the best part of it all is that I would get to be with my mate.",
+          "romance_beat": "United front and mutual relief as Parker stands by Jasmine through multiple life-or-death battles and takes her home.",
+          "audio_concerns": "Deus ex machina appearance of the Moon Goddess followed immediately by a sudden ambush by Jared creates chaotic action blocking that needs careful pacing.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 42",
+          "summary": "Jasmine returns to the pack house, attends a celebratory party, and retreats to the bedroom with Parker where they consummate their bond and he marks her.",
+          "open_question": "How will the pack transition into peacetime now that the bond is complete and all threats are neutralized?",
+          "ending_type": "romantic_spike",
+          "end_hook_strength": 1,
+          "ending_quote": "\"I love you,\" he murmured, his voice soft and barely above a whisper. I smiled up at him and cupped his face. \"I love you, too.\"",
+          "romance_beat": "Consummation of the mating bond accompanied by mutual marking and vocal declarations of love.",
+          "audio_concerns": "Extended, explicit sex scene with on-page author warnings requires careful tonal balancing and compliance with platform audio standards.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 43",
+          "summary": "Jasmine learns the meaning behind Parker's tattoo, facilitates Hannah's reunion with Dakota, and discovers her mating mark features a royal crown.",
+          "open_question": "Why does Jasmine's mating mark have a crown, and how does it connect to the supernatural hierarchy?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "I tightened my hold on his hand. He glanced down at me and smiled, his whole face lighting up. I definitely love this Alpha.",
+          "romance_beat": "Comfortable domestic bliss, playful flirting, and passionate intimacy reinforcing their commitment after the initial rejection.",
+          "audio_concerns": "Meta pop-culture references (such as Teen Wolf characters) and author notes about repetitive tattoo questions disrupt narrative immersion.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Epilogue",
+          "summary": "A year later, the Moon Goddess warns a pregnant Jasmine in a dream about a prophecy surrounding her daughter, after which Jasmine gives birth to baby Liana.",
+          "open_question": "How will Parker and Jasmine protect their daughter Liana from the rival supernatural factions and kings hunting for her prophesied power?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "\"Let's finish our shower,\" I suggested. He grinned at that and took my lips with his.",
+          "romance_beat": "Loving parenthood and tender post-birth care as Parker bathes Jasmine and pledges mutual devotion.",
+          "audio_concerns": "A heavy exposition dump delivered in a dream space by the Moon Goddess interrupts the emotional flow right before an abrupt transition into labor.",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Will Parker and Jasmine's fully cemented bond be strong enough to protect their prophesied daughter from the upcoming supernatural war?",
+      "open_threads": [
+        "The Moon Goddess's prophecy about baby Liana ruling over all supernaturals and ending an impending war.",
+        "The looming threat of the Werewolf King and other supernatural factions seeking the child's power.",
+        "Hannah's integration into the pack following her reunion with her brother Dakota."
+      ],
+      "pacing_notes": "The pacing accelerates dramatically into rapid villain elimination (Darius via divine intervention, Jared via sudden stabbing) before downshifting sharply into prolonged slice-of-life domesticity and explicit romance. The epilogue introduces an entirely new sequel premise via prophecy exposition rather than concluding active narrative tension."
+    }
+  },
+  "usage": [
+    {
+      "step": "reader:opening",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 26739,
+      "output_tokens": 2692
+    },
+    {
+      "step": "reader:middle",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 16065,
+      "output_tokens": 1143
+    },
+    {
+      "step": "reader:ending",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 15961,
+      "output_tokens": 1200
+    },
+    {
+      "step": "judge",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 64541,
+      "output_tokens": 2678
+    }
+  ]
+}

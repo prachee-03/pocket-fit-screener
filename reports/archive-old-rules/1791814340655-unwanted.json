@@ -1,0 +1,448 @@
+{
+  "id": "1791814340655-unwanted",
+  "createdAt": "2026-10-12T14:12:20.655Z",
+  "provider": "Gemini (free tier)",
+  "model": "gemini-3-flash-preview, gemini-3.6-flash",
+  "durationSec": 284,
+  "input": {
+    "title": "Unwanted",
+    "platform": "Wattpad — https://www.wattpad.com/story/98944821-unwanted (by MaliaReeds, ~14.7M reads; Wattpad Featured)",
+    "genre": "Werewolf, abuse survivor, fated mates, rogue on the run, slow burn",
+    "totalChapters": "86 chapters + epilogue (completed)",
+    "synopsis": "Malia Pierce, 19, is alone and constantly on the move, afraid her tormentors will find her. She is the daughter of the Phobos pack's Alpha, a man who despised her, abused her from the age of five, and sold her to a pack of sadistic men when she was fifteen. She has never been shown love and cannot trust. Orion Black, the 21-year-old Alpha of the Mountain Ridge pack, was raised to treat women with respect and has been searching for his mate since his first shift at sixteen. A slow burn, not an instant-love story.",
+    "middleLabel": "Chapters 41–44",
+    "endingLabel": "Chapter 83 + Chapters 85–86 + Epilogue",
+    "sectionsProvided": [
+      "opening",
+      "middle",
+      "ending"
+    ],
+    "wordCounts": {
+      "opening": 11771,
+      "middle": 5459,
+      "ending": 4975
+    }
+  },
+  "weightedScore": 67.5,
+  "decision": "KILL",
+  "failedGates": [
+    "Can't last: story engine won't sustain 100+ hours"
+  ],
+  "scores": {
+    "opening_promise": {
+      "score": 9,
+      "rationale": "The promise is immediate and visceral: a brutally abused 'fighting wolf' finds a safe haven with a 'Green Flag' Alpha. The contrast between her horrific past and his respectful nature creates a clear emotional roadmap for the listener.",
+      "evidence": [
+        {
+          "quote": "I never wanted to kill, to take away peoples' ability to live but that's how it worked here. It was either kill or be killed.",
+          "chapter": "Chapter 1",
+          "verified": true
+        },
+        {
+          "quote": "\"Mate.\" he whispered. 'Mate.' My wolf confirmed. Then I ran. It was the one thing I did best.",
+          "chapter": "Chapter 8",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "hook_density": {
+      "score": 8,
+      "rationale": "The first ten chapters are very effective at cycling through high-stakes beats: the escape from the fire, the rogue attack, the hospital escape attempt, and the public challenge from a rival.",
+      "evidence": [
+        {
+          "quote": "My vision was clouded over and I felt myself shift back. I watched him pounce and I waited for my final blow, but it never came.",
+          "chapter": "Chapter 3",
+          "verified": true
+        },
+        {
+          "quote": "\"I, Rebecca Moore, challenge Malia for her spot in this pack.\" She said, looking dead into my eyes. \"I accept your challenge.\"",
+          "chapter": "Chapter 10",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "early_arc_shape": {
+      "score": 9,
+      "rationale": "The arc is expertly shaped for audio; it moves from external survival (pits/rogues) to internal emotional conflict (trusting Orion) to pack-level social conflict (Rebecca).",
+      "evidence": [
+        {
+          "quote": "I had a week to figure him out. A week until I joined his pack.",
+          "chapter": "Chapter 9",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "engine_durability": {
+      "score": 3,
+      "rationale": "The source material is only ~106k words, which is far too short for a 1,000-episode show. Furthermore, the primary antagonist (Master Gordon) is confronted and the threat is largely neutralized by the middle, leaving only domestic bliss for the final third.",
+      "evidence": [
+        {
+          "quote": "Master smiled at me once more before he turned and disappeared back into the veil of darkness.",
+          "chapter": "Chapter 44",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "end_motivation": {
+      "score": 2,
+      "rationale": "The story concludes with a total resolution of all threads, including a multi-year time jump and four children. There are no lingering mysteries or 'big bads' to keep a listener paying into a second season.",
+      "evidence": [
+        {
+          "quote": "Looking out the window, up at the silver moon, I prayed, thanking her for all she had done for me.",
+          "chapter": "Epilogue",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "romance_tension": {
+      "score": 7,
+      "rationale": "The slow burn is well-executed because it is rooted in Malia's trauma rather than simple misunderstandings. Orion's extreme patience creates a 'healing' romance that is highly addictive for this demographic.",
+      "evidence": [
+        {
+          "quote": "I was wonder if I could bath you. I won't touch or look at anything you don't want me to.",
+          "chapter": "Chapter 41",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "audio_adaptability": {
+      "score": 9,
+      "rationale": "The writing is dialogue-forward and relies on clear, high-emotion scenes. The wolf-fighting and fire sequences in the opening provide excellent opportunities for immersive sound design.",
+      "evidence": [
+        {
+          "quote": "The old oak finally gave out with a loud 'SNAP' and I ran. I ran and I ran hard.",
+          "chapter": "Chapter 2",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "us_market_fit": {
+      "score": 10,
+      "rationale": "This is 'prime' US werewolf content. It hits the 'Abused/Rogue Luna' and 'Protective Alpha' tropes that dominate the charts on Wattpad and existing audio platforms.",
+      "evidence": [
+        {
+          "quote": "I'm Orion, Alpha of the Mountain Ridge pack.",
+          "chapter": "Chapter 8",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    }
+  },
+  "hookMetrics": {
+    "chaptersLogged": 10,
+    "strongHookEndings": 8,
+    "averageHookStrength": 2.1
+  },
+  "lengthEstimate": {
+    "totalChapters": 86,
+    "avgWordsPerChapter": 1234,
+    "estimatedTotalWords": 106124,
+    "estimatedAudioHours": 11.8
+  },
+  "quoteCheck": {
+    "total": 10,
+    "verified": 10
+  },
+  "judge": {
+    "opening_promise_statement": "A traumatized survivor of the werewolf fighting pits must learn to trust the powerful Alpha who claims she is his fated mate before her sadistic former masters return to reclaim their prize.",
+    "central_engine": "The primary engine is Malia's psychological recovery and the looming threat of Master Gordon and Alpha Pierce; however, this engine only sustains about 40-50 chapters before shifting into a domestic pregnancy arc.",
+    "strengths": [
+      "Visceral, high-stakes opening that immediately hooks the listener's empathy.",
+      "Perfect alignment with high-performing US werewolf tropes (fated mates, protective Alpha).",
+      "Strong 'Green Flag' male lead who provides a satisfying emotional payoff for the female lead's trauma.",
+      "Excellent use of cliffhangers in the first 10 chapters to drive early retention."
+    ],
+    "risks": [
+      "Extremely short source material (11.8 hours) requires massive expansion to reach Pocket FM's 100-hour target.",
+      "The main conflict resolves too early, leading to a 'sagging middle' that shifts into domesticity.",
+      "The 'Master Gordon' villain is somewhat one-dimensional and lacks a complex long-term plan."
+    ],
+    "red_flags": [
+      "Graphic depictions of animal/wolf abuse and domestic violence in the opening and flashbacks may require content warnings or slight softening for some advertisers."
+    ],
+    "one_line_pitch": "She was a broken slave in the fighting pits until the world's most powerful Alpha claimed her as his mate—and vowed to kill anyone who touched her.",
+    "one_line_kill_reason": "The story is far too short and the central conflict resolves too early to sustain a 1,000-episode monetization model.",
+    "decision_explanation": "I recommend a 'Conditional Acquire.' The opening 25 chapters are gold for audio retention and US market fit, but the story engine dies halfway through. To make this a Pocket FM success, an adaptation team would need to significantly expand the 'Master Gordon' threat, perhaps making him a recurring shadow villain who isn't confronted until episode 600, and adding B-plots involving Beta Caspian and the rival Rebecca to fill the 100-hour requirement. Without massive expansion, it will churn listeners once the couple gets together.",
+    "human_check_questions": [
+      "Can the writer provide more lore on the 'Master's' organization to expand the middle-act conflict?",
+      "Are there existing subplots in the full text involving the Nightingale Pack that can be elevated to main-story status?",
+      "Is the 'selective mutism' aspect of Malia's character consistent enough to be a primary audio device?"
+    ]
+  },
+  "readerLogs": {
+    "opening": {
+      "chapters": [
+        {
+          "chapter": "Chapter 1",
+          "summary": "Malia, a captive wolf forced into a brutal fighting ring, kills a fellow prisoner to survive another day in the freezing cold.",
+          "open_question": "How long can Malia endure the physical and psychological torture of the fighting pits before she breaks?",
+          "ending_type": "reversal",
+          "end_hook_strength": 2,
+          "ending_quote": "I never wanted to kill, to take away peoples' ability to live but that's how it worked here. It was either kill or be killed.",
+          "romance_beat": "None.",
+          "audio_concerns": "Heavy sound design required for wolf fighting, bone-snapping, and the rowdy, bloodthirsty crowd.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 2",
+          "summary": "Malia's captors set the camp on fire, and she manages to escape into the woods after her tethering tree burns through.",
+          "open_question": "Where will a starving, injured wolf go to find safety after years of captivity?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 2,
+          "ending_quote": "My body was weak and frail from being kept in such poor conditions but I was finally free. Then the darkness from sleep overtook my deprived body.",
+          "romance_beat": "None.",
+          "audio_concerns": "Intense fire crackling and the high-pitched yips and screams of dying wolves.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 3",
+          "summary": "Two years after her escape, Malia is living as a loner but is cornered and nearly killed by a group of rogues before a mysterious man intervenes.",
+          "open_question": "Who is the man who found Malia, and is he a new threat or a savior?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "My vision was clouded over and I felt myself shift back. I watched him pounce and I waited for my final blow, but it never came. I heard a man's voice before I fell unconscious.",
+          "romance_beat": "None.",
+          "audio_concerns": "The transition between Malia's internal wolf thoughts and the external rogue attack needs distinct vocal processing.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 4",
+          "summary": "Malia wakes up in a pack infirmary and attempts a desperate, violent escape before being restrained by Beta Caspian.",
+          "open_question": "Will Malia realize she is in a safe pack, or will her trauma force her to keep fighting her rescuers?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 2,
+          "ending_quote": "He restrained me gently,trying not to hurt me. \"Whoa there! Calm down! I'm not going to hurt you.\" I shook my arms from his grasp. \"Don't touch me.\"I growled.",
+          "romance_beat": "None.",
+          "audio_concerns": "The sound of the door being busted down and the struggle with the IV needle.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 5",
+          "summary": "Malia is treated for her injuries and moved to a private room where she takes a bath, symbolically washing away the blood of her past.",
+          "open_question": "Now that she is physically healing, will Malia be able to lower her guard around the Mountain Ridge pack?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "I sat there, in the warm tub watching the clean water turn pink from the dried blood of the ones I killed.",
+          "romance_beat": "None.",
+          "audio_concerns": "The doctor's clinical tone vs. Malia's silent, internal panic.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 6",
+          "summary": "Malia encounters Rebecca, a hostile pack member who claims the Alpha belongs to her and threatens to have Malia disposed of.",
+          "open_question": "Will the Alpha side with his pack member or the mysterious newcomer when he returns?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 2,
+          "ending_quote": "I made my way up to my room and locked the door. I felt the hot tears of terror roll down my face, letting out the fears of the Alpha arriving back home.",
+          "romance_beat": "Introduction of a romantic rival (Rebecca).",
+          "audio_concerns": "Rebecca's voice is described as 'high, shrilled' and 'piercing,' which could be grating for listeners if overdone.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 7",
+          "summary": "A traumatic flashback reveals that Malia's father, Alpha Pierce, brutally whipped and nearly killed her when she was seven years old.",
+          "open_question": "Is Malia's father still looking for her, and how deep do her psychological scars go?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "I ran until I forgot. My heart was clenching in pain and sadness. I whimpered and my lip twitched. I stopped at a lake and laid out in the sun, drowning out my sorrows.",
+          "romance_beat": "None.",
+          "audio_concerns": "The flashback sequence involves heavy violence and the sound of a whip, requiring careful balancing.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 8",
+          "summary": "Alpha Orion returns and finds Malia in the woods during an anxiety attack; they realize they are fated mates, but Malia flees in terror.",
+          "open_question": "Can Orion convince Malia that he isn't like the abusive men from her past?",
+          "ending_type": "romantic_spike",
+          "end_hook_strength": 3,
+          "ending_quote": "\"Mate.\" he whispered. 'Mate.' My wolf confirmed. Then I ran. It was the one thing I did best.",
+          "romance_beat": "Fated mate discovery; Orion's scent (cedar, pine, and Axe) triggers Malia's wolf.",
+          "audio_concerns": "The 'sparks' Malia feels upon touch and the internal wolf confirmation need a specific audio cue.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 9",
+          "summary": "Orion and Malia share a quiet moment on the porch where he gives her his hoodie and she agrees to join his pack in one week.",
+          "open_question": "What will happen during the week Malia has to 'figure him out' before she commits to the pack?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 2,
+          "ending_quote": "I had a week to figure him out. A week until I joined his pack.",
+          "romance_beat": "Orion gives Malia his hoodie; they share a non-verbal 'getting to know you' game.",
+          "audio_concerns": "The scene relies heavily on gestures (pointing, nodding) which must be clearly narrated or sound-designed.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 10",
+          "summary": "At the pack ceremony, Orion introduces Malia as his mate and the future Luna, prompting Rebecca to challenge her for the position.",
+          "open_question": "Can an injured and traumatized Malia defeat a trained head warrior in a physical challenge?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "\"I, Rebecca Moore, challenge Malia for her spot in this pack.\" She said, looking dead into my eyes. \"I accept your challenge.\"",
+          "romance_beat": "Orion publicly claims Malia as his mate and future Luna.",
+          "audio_concerns": "The transition from the crowd's cheering to the sudden silence of the challenge.",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Will Malia's history of extreme abuse and her fear of Alphas prevent her from accepting her fated bond with Orion, especially as she faces immediate threats within his own pack?",
+      "open_threads": [
+        "The outcome of the physical challenge between Malia and Rebecca",
+        "The mystery of Malia's mother and why her father blamed her for the mother's death",
+        "Whether Malia's father (Alpha Pierce) or her former captors are still hunting her",
+        "Malia's selective mutism and when she will choose to speak more freely"
+      ],
+      "pacing_notes": "The pacing starts with high-intensity action (fighting and fire) before slowing down significantly for Malia's recovery and the 'slow burn' introduction to Orion. The use of a long flashback in Chapter 7 provides necessary context but halts the present-day momentum. The tension ramps up again in Chapter 10 with the public challenge, providing a strong hook for the next section."
+    },
+    "middle": {
+      "chapters": [
+        {
+          "chapter": "Chapter 41",
+          "summary": "Orion gently bathes Malia, cares for her wounded foot, respects her boundaries, and leaves her to sleep with a sweet comforting note.",
+          "open_question": "Will Malia begin to fully trust Orion after experiencing his gentle, respectful care?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "My body was still heated from the warm bath, quickly warming up the covers and making me feel more cozy. With these conditions, I quickly and easily dozed off.",
+          "romance_beat": "Orion tenderly bathes Malia with strict respect for her boundaries and leaves a sweet handwritten note that comforts her.",
+          "audio_concerns": "The intimate bathroom setting relies on quiet, delicate narration to capture the soft splashing and gentle, sensitive dialogue.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 42",
+          "summary": "Malia endures a gruesome nightmare of Orion and his pack being slaughtered by her father and master, waking up in distress to seek comfort in Orion's arms.",
+          "open_question": "Will Malia's violent past end up destroying the safety she is finding with Orion?",
+          "ending_type": "romantic_spike",
+          "end_hook_strength": 2,
+          "ending_quote": "He smiled gently and wrapped his arms around me. \"Of course you can.\"",
+          "romance_beat": "Malia asks Orion for another hug after her nightmare, showing her growing emotional reliance on him.",
+          "audio_concerns": "Abrupt audio transition required between the violent narrative tone of the nightmare battle and Malia waking up crying.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 43",
+          "summary": "Malia panics upon realizing she trusts Orion, but her anxiety shifts to horror when Rebecca delivers a blood-stained letter from Master warning he will visit tonight.",
+          "open_question": "How will Orion protect Malia when her former master arrives tonight as promised?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "I sat there while he rocked me, assuring me that everything will turn out fine. I thought otherwise.",
+          "romance_beat": "Orion holds Malia closely in bed, begging her to stay in his arms, and later rocks her gently to soothe her fear.",
+          "audio_concerns": "Rebecca's spiteful delivery of the bloodied letter needs clear character voice contrast against Malia's internal panic.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 44",
+          "summary": "Orion and Malia confront Master Gordon and Alpha Pierce at the territory line, where Gordon demands Malia's return, threatens war, and hints at an insider in Orion's ranks.",
+          "open_question": "Who in Orion's pack is secretly aiding Master Gordon?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 3,
+          "ending_quote": "Master smiled at me once more before he turned and disappeared back into the veil of darkness.",
+          "romance_beat": "Orion fiercely claims Malia as his mate, shields her body with his own, and defends her against her abusers.",
+          "audio_concerns": "Complex night-time confrontation scene with multiple male villains demanding distinct voices and strong spatial presence.",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Can Orion defend Malia against her ruthless former master and father while helping her overcome her severe trauma to fully accept their mate bond?",
+      "open_threads": [
+        "The identity of the traitor inside Orion's pack who acknowledged Gordon during the confrontation.",
+        "Master Gordon's promise to return with a much larger force to take Malia back by force.",
+        "Malia's struggle to accept her growing feeling of trust in Orion without succumbing to fear."
+      ],
+      "pacing_notes": "This section balances character-driven romance and trauma healing in Chapters 41 and 42 with sudden narrative momentum in Chapters 43 and 44. The blood-stained note in Chapter 43 and the standoff in Chapter 44 build significant retention strength, capped by a traitor hint that creates strong incentive for listeners to play the next episode."
+    },
+    "ending": {
+      "chapters": [
+        {
+          "chapter": "Chapter 83",
+          "summary": "Orion and Malia share an intimate moment in the sacred water but stop before full consummation due to the location's sanctity; they return home where Malia surprises him in their decorated bedroom.",
+          "open_question": "Will Malia and Orion finally consummate their bond in the bedroom?",
+          "ending_type": "romantic_spike",
+          "end_hook_strength": 2,
+          "ending_quote": "\"Me. Your surprise is me.\"",
+          "romance_beat": "High intimacy, mutual declaration of love, and the transition to their first sexual encounter.",
+          "audio_concerns": "The description of the Iunae Lumen flowers closing and the pale sliver light is very visual; the sound of water and forest ambiance needs careful layering.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 85",
+          "summary": "The morning after their first night together, Orion admires Malia's scars and beauty, leading to a second intimate encounter in the shower where they reaffirm their soul-bond.",
+          "open_question": "Now that they are fully bonded and the external threats are gone, what is the next step for their pack life?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "We were one being, one soul living in two bodies, bound to live together on Earth until we met again in the heavens and stars.",
+          "romance_beat": "Post-coital bliss, acceptance of physical scars, and a shower scene.",
+          "audio_concerns": "Heavy focus on internal monologue and sensory descriptions like the smell of arousal and feeling of shocks which are hard to convey without explicit narration.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 86",
+          "summary": "Two months later, Malia suffers from morning sickness and eventually learns from Orion's mother that she is pregnant, a revelation she later shares with an ecstatic Orion.",
+          "open_question": "How will the pack react to the news of a new heir, and will Malia's pregnancy be healthy?",
+          "ending_type": "revelation",
+          "end_hook_strength": 2,
+          "ending_quote": "\"And you, little one. I love you too.\"",
+          "romance_beat": "Pregnancy reveal and the emotional bonding over their future child.",
+          "audio_concerns": "The mind-link conversation between Orion and Malia needs a distinct audio effect to differentiate it from spoken dialogue.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Epilogue",
+          "summary": "Years later, Malia and Orion have three children and are expecting a fourth, living a peaceful and happy life together.",
+          "open_question": "None; the story concludes with a complete happily-ever-after.",
+          "ending_type": "soft_close",
+          "end_hook_strength": 0,
+          "ending_quote": "Looking out the window, up at the silver moon, I prayed, thanking her for all she had done for me.",
+          "romance_beat": "Established domestic bliss and happily ever after (HEA).",
+          "audio_concerns": "Managing the voices of three young children and the sounds of a busy kitchen including baking and kids running.",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Can Malia move past her traumatic history to build a stable, loving family with Orion?",
+      "open_threads": [
+        "The management of the Nightingale Pack",
+        "The growth of their four children",
+        "The ongoing leadership of the Mountain Ridge pack"
+      ],
+      "pacing_notes": "The pacing shifts from high-tension romance and intimacy in Chapters 83 and 85 to a rapid time-jump in Chapter 86 (two months) and a massive jump in the Epilogue (several years). It moves quickly to provide a complete emotional resolution and payoff for the long-term listener."
+    }
+  },
+  "usage": [
+    {
+      "step": "reader:opening",
+      "model": "gemini-3-flash-preview",
+      "input_tokens": 15025,
+      "output_tokens": 2107
+    },
+    {
+      "step": "reader:middle",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 7159,
+      "output_tokens": 989
+    },
+    {
+      "step": "reader:ending",
+      "model": "gemini-3-flash-preview",
+      "input_tokens": 7007,
+      "output_tokens": 908
+    },
+    {
+      "step": "judge",
+      "model": "gemini-3-flash-preview",
+      "input_tokens": 33841,
+      "output_tokens": 1771
+    }
+  ]
+}

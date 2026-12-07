@@ -1,0 +1,322 @@
+{
+  "id": "1791789575462-shifted-fate",
+  "createdAt": "2026-10-12T07:19:35.462Z",
+  "provider": "Gemini (free tier)",
+  "model": "gemini-3.8-flash, gemini-3.6-flash",
+  "durationSec": 132,
+  "input": {
+    "title": "Shifted Fate",
+    "platform": "GoodNovel — https://www.goodnovel.com/book/Shifted-Fate_31000816846 (by Alicia S. Rivers, completed, 1.5M views, rated 9.7)",
+    "genre": "Werewolf, rebirth / second chance, revenge, betrayed Luna, new mate",
+    "totalChapters": "655 (completed)",
+    "synopsis": "Amy was the luna of her pack, growing a pup in her stomach when the alpha betrayed her and took her life, and that of her pup. When she woke up six years earlier she decided to change everything. Revenge would be something she focused on.",
+    "sectionsProvided": [
+      "opening"
+    ],
+    "wordCounts": {
+      "opening": 10636,
+      "middle": 0,
+      "ending": 0
+    }
+  },
+  "weightedScore": 53,
+  "decision": "KILL",
+  "failedGates": [
+    "Fails to grab: weak hooks in the first hour"
+  ],
+  "scores": {
+    "opening_promise": {
+      "score": 8,
+      "rationale": "The opening chapter establishes an intense, emotionally charged revenge and regression premise. Within two chapters, the protagonist dies from a forced C-section, wakes up six years in the past, and explicitly vows vengeance against her abusive mate and stepsister. The promise is clear, immediate, and high-stakes.",
+      "evidence": [
+        {
+          "quote": "I smiled up at him as I felt my life from my body.",
+          "chapter": "Chapter 1",
+          "verified": true
+        },
+        {
+          "quote": "Because make no mistake, Brandon and Shannon would pay.",
+          "chapter": "Chapter 2",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "hook_density": {
+      "score": 4,
+      "rationale": "While Chapters 1, 2, 9, and 10 end on strong narrative turns or cliffhangers, Chapters 3, 5, 6, 7, and 8 close softly on mundane activities like dress shopping and eating. A three-chapter stretch in the mall drastically slows down momentum and lacks forward-pushing episode hooks.",
+      "evidence": [
+        {
+          "quote": "Something was horribly wrong here. And I didn’t have long to figure it out.",
+          "chapter": "Chapter 9",
+          "verified": true
+        },
+        {
+          "quote": "There was a knock on my door. “Time to go, baby.” My dad’s word jolted us back to the here and now. This was going to be good.",
+          "chapter": "Chapter 10",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "early_arc_shape": {
+      "score": 5,
+      "rationale": "The first ten chapters feature a high-impact opening regression that quickly decelerates into travel and extended mall filler. Momentum only recovers in Chapter 9 with the discovery of hypnotic mind control over the Alpha. The structural shape sags considerably in the middle of the first hour block.",
+      "evidence": [
+        {
+          "quote": "“Sweetie, how did you get over here?” My dad smiled, and I felt my knees go weak.",
+          "chapter": "Chapter 9",
+          "verified": true
+        }
+      ],
+      "confidence": "medium",
+      "unevidenced": false
+    },
+    "engine_durability": {
+      "score": 5,
+      "rationale": "The estimated audio runtime of ~77 hours (655 chapters) falls well below Pocket FM's ideal 100-200+ hour threshold. While witch magic and mind control subplots add depth, without middle chapters supplied, long-term engine sustainability cannot be confirmed.",
+      "evidence": [
+        {
+          "quote": "One of her powers was exactly what you explained, a second chance.",
+          "chapter": "Chapter 5",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "end_motivation": {
+      "score": 4,
+      "rationale": "Because late and ending chapters were not provided, end-game motivation must be inferred strictly from setup. The unresolved threads regarding revenge against Brandon and the foreshadowed Lycan King provide theoretical payoffs, but late-stage payoff momentum remains unverified.",
+      "evidence": [
+        {
+          "quote": "I would take the Lycan King over Brandon.",
+          "chapter": "Chapter 3",
+          "verified": true
+        }
+      ],
+      "confidence": "low",
+      "unevidenced": false
+    },
+    "romance_tension": {
+      "score": 3,
+      "rationale": "The romantic dynamic is absent in the opening ten chapters because the protagonist completely rejects her toxic fated mate in Chapter 1 and no alternative male lead is physically introduced. The story operates primarily on family protection and revenge rather than romantic push-pull chemistry.",
+      "evidence": [
+        {
+          "quote": "It would be a cold day in hell before I accepted him as a mate.",
+          "chapter": "Chapter 3",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "audio_adaptability": {
+      "score": 7,
+      "rationale": "The narrative is highly dialogue-driven with clear, distinct scene beats and a single primary perspective. However, the extreme surgical violence in Chapter 1 requires adaptation sensitivity, and telepathic or magical elements will need distinct vocal sound design.",
+      "evidence": [
+        {
+          "quote": "I used my Alpha strength to freeze everyone, including my mate.",
+          "chapter": "Chapter 1",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    },
+    "us_market_fit": {
+      "score": 8,
+      "rationale": "Rebirth, betrayed Luna, werewolf packs, and revenge against an abusive alpha are premier tropes for the US audio romantasy audience. The prose is clean, accessible, and fits contemporary US commercial expectations without requiring heavy localization.",
+      "evidence": [
+        {
+          "quote": "I lived another life, and I died.",
+          "chapter": "Chapter 5",
+          "verified": true
+        }
+      ],
+      "confidence": "high",
+      "unevidenced": false
+    }
+  },
+  "hookMetrics": {
+    "chaptersLogged": 10,
+    "strongHookEndings": 5,
+    "averageHookStrength": 1.6
+  },
+  "lengthEstimate": {
+    "totalChapters": 655,
+    "avgWordsPerChapter": 1064,
+    "estimatedTotalWords": 696920,
+    "estimatedAudioHours": 77.4
+  },
+  "quoteCheck": {
+    "total": 10,
+    "verified": 10
+  },
+  "judge": {
+    "opening_promise_statement": "A betrayed she-wolf who dies in a brutal forced C-section wakes up six years in the past, determined to master her latent witch magic, reject her abusive fated mate, and exact absolute revenge.",
+    "central_engine": "Can Amy hide her scent and master her witch heritage to bring down Alpha Brandon while freeing her father's pack from supernatural mind control, running until her final confrontation with Brandon and her bonding with a new partner?",
+    "strengths": [
+      "Immediate, high-impact regression hook in Chapter 1 that establishes severe emotional stakes.",
+      "Popular US market tropes combining werewolf pack dynamics, second-chance rebirth, and betrayed Luna revenge.",
+      "Dialogue-driven prose that easily converts to multi-cast audio dramatization."
+    ],
+    "risks": [
+      "Significant pacing drag in Chapters 6-8 spent on low-stakes mall and dress shopping, which threatens early listener retention.",
+      "Complete absence of romantic tension or a viable male lead across the first ten chapters.",
+      "Total audio runtime (~77 hours) falls short of Pocket FM's preferred 100-200+ hour target."
+    ],
+    "red_flags": [
+      "Graphic unanesthetized C-section and forced infanticide in Chapter 1 require content warnings and adaptation smoothing."
+    ],
+    "one_line_pitch": "Reborn six years after her abusive alpha mate murdered her pup, a she-wolf uses ancient witch magic to reject her fated bond and dismantle his pack.",
+    "one_line_kill_reason": "The romantic tension is non-existent in the opening block, and low-stakes shopping filler in chapters 6-8 stalls narrative momentum right before the paywall.",
+    "decision_explanation": "Pass on acquisition or require substantial structural rewriting of chapters 3-8 before adapting. While the Chapter 1 regression hook and US trope fit are exceptionally strong, the dramatic momentum sags severely into domestic shopping drama by Chapter 6, and the romance engine is completely absent in the first hour. Additionally, the 655-chapter total (~77 hours) is shorter than Pocket FM's ideal long-form catalogue length.",
+    "human_check_questions": [
+      "Verify whether the secondary love interest (the Lycan King) is introduced early enough in middle chapters to build romantic retention.",
+      "Check if the 655 published chapters maintain narrative pacing or collapse into repetitive filler after the mind-control subplot resolves.",
+      "Assess whether Chapter 1's graphic surgical violence complies with platform content distribution guidelines across audio stores."
+    ]
+  },
+  "readerLogs": {
+    "opening": {
+      "chapters": [
+        {
+          "chapter": "Chapter 1",
+          "summary": "Amy suffers through a brutal, unanesthetized C-section on the orders of her mate Brandon and stepsister Shannon, dying after Brandon realizes too late that the slaughtered pup was truly his.",
+          "open_question": "How will Amy be reborn or sent back in time to alter her tragic fate?",
+          "ending_type": "reversal",
+          "end_hook_strength": 3,
+          "ending_quote": "I smiled up at him as I felt my life from my body. And then I was free.",
+          "romance_beat": "Devastating betrayal and absolute destruction of the mate bond between Amy and Alpha Brandon.",
+          "audio_concerns": "Extremely graphic surgical violence and infanticide require sound effects moderation and content sensitivity.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 2",
+          "summary": "Amy awakens six years in the past on her eighteenth birthday, persuades her mother to let her avoid school to dodge Brandon, and physically overpowers Shannon when caught snooping.",
+          "open_question": "How will Amy mask her scent to ensure Brandon never recognizes her as his destined mate?",
+          "ending_type": "emotional_turn",
+          "end_hook_strength": 2,
+          "ending_quote": "I tried to remember everything that happened in the last six years that could help me with my plan. Because make no mistake, Brandon and Shannon would pay.",
+          "romance_beat": "Amy renounces the concept of fated mates entirely, resolving never to mate with Brandon.",
+          "audio_concerns": "Rapid internal shifts between present morning routine and graphic memories of her previous life.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 3",
+          "summary": "Amy prepares to leave for her father's pack, fights off another assault by Shannon downstairs, and declares she would rather take the feared Lycan King than Brandon.",
+          "open_question": "What tools or knowledge will Amy's biological father provide to shield her from the mate bond?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "I nodded as I stood and kissed my mother goodbye before I left.",
+          "romance_beat": "Foreshadowing of the legendary Lycan King as an alternative mate while totally rejecting Brandon.",
+          "audio_concerns": "High-pitched screeching and screaming arguments during the family confrontation need audio leveling.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 4",
+          "summary": "Beta Ronnie flies Amy to the Silvermoon Pack, where she safely reunites with her protective father, Alpha Devlin, and prepares to reveal her time-travel secret.",
+          "open_question": "Will Alpha Devlin believe Amy's claims of living an entire alternate timeline?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "I never had to second guess if I was going crazy here. So finally I settled fully and told my story.",
+          "romance_beat": "None; focus is entirely on familial warmth and safety.",
+          "audio_concerns": "Physical struggle over the steering wheel while driving at high speed needs clear foley to convey the action clearly.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 5",
+          "summary": "Amy confesses her previous life to her father, who reveals he is half-witch, underwent a time regression himself, and faked cheating on Amy's mother to save their lives.",
+          "open_question": "What witch abilities does Amy possess, and how will Devlin train her to conceal her scent?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "“I’d kill your alpha mate if I could.” “You would start a war.” I shook my head and left with a last hug from my dad.",
+          "romance_beat": "Tragic backstory of Alpha Devlin intentionally severing his bond with Amy's mother to preserve her life.",
+          "audio_concerns": "Wolf shifting sound effects and Loki's deep, rumbling vocal filter during his brief shift in the office.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 6",
+          "summary": "Amy reunites with her best friend Cassie, chats with her unshifted inner wolf Nix, and agrees to go shopping while learning that low-ranked pack members are facing severe bullying.",
+          "open_question": "Why is Alpha Devlin's pack hierarchy allowing unranked she-wolves to abuse lower-ranking members?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "“Let’s go have some fun. Parade me all you want. I’m here all summer.” I smiled and pushed the Amanda bullshit to the back of my mind. I would handle her as soon as I could.",
+          "romance_beat": "Amy mocks Brandon's weak alpha aura and lack of true devotion.",
+          "audio_concerns": "Internal telepathic dialogue between Amy and her wolf Nix needs distinctive voice design from normal voiceover.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 7",
+          "summary": "At the shopping mall, Amy defends Cassie from bully Amanda over a dress, temporarily letting Nix take control to reprimand the pack's lack of discipline.",
+          "open_question": "How will Amanda retaliate against Amy and Cassie after being humiliated in public?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "“Of course.” Nix receded to the back of my mind. But she was already deep in conversation with Loki. I knew we would have an interesting conversation with my father tonight.",
+          "romance_beat": "None.",
+          "audio_concerns": "Nix speaking physically through Amy's vocal cords requires a layered or smoky vocal effect.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 8",
+          "summary": "Amy purchases matching jewelry for Cassie and herself, effortlessly defying Amanda's aunt Aurora, who arrogantly claims she is destined to become the pack's next Luna.",
+          "open_question": "Is Aurora deliberately enchanting or manipulating Alpha Devlin to seize control of the pack?",
+          "ending_type": "soft_close",
+          "end_hook_strength": 1,
+          "ending_quote": "“Because it’s amazing.” Then I grabbed for my plates. “Let’s eat, then we can go back to the house.” So that’s what we did.",
+          "romance_beat": "None.",
+          "audio_concerns": "Mental compulsion commands placed on side characters require subtle audio cues.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 9",
+          "summary": "Amy confronts her father about pack instability, only to discover that both Devlin and Ronnie fall into an unnatural, glazed trance whenever Aurora's name is spoken.",
+          "open_question": "What kind of witchcraft or hypnotic compulsion has Aurora placed over Devlin and Ronnie?",
+          "ending_type": "revelation",
+          "end_hook_strength": 2,
+          "ending_quote": "“Sweetie, how did you get over here?” My dad smiled, and I felt my knees go weak. Something was horribly wrong here. And I didn’t have long to figure it out.",
+          "romance_beat": "Devlin claims Aurora is more beautiful than his true mate, signaling severe supernatural interference.",
+          "audio_concerns": "Actors playing Devlin and Ronnie must convey a sudden vacant, hypnotic monotone during their spellbound state.",
+          "ending_quote_verified": true
+        },
+        {
+          "chapter": "Chapter 10",
+          "summary": "Amy and Cassie get fully dressed in glamorous gowns and fine jewelry for the homecoming party, ready to make an entrance and uncover the truth behind Aurora's influence.",
+          "open_question": "How will the pack and Aurora react when Amy and Cassie arrive looking stunning and wearing the disputed jewelry?",
+          "ending_type": "cliffhanger",
+          "end_hook_strength": 2,
+          "ending_quote": "There was a knock on my door. “Time to go, baby.” My dad’s word jolted us back to the here and now. This was going to be good.",
+          "romance_beat": "None.",
+          "audio_concerns": "Long visual descriptions of makeup, hairstyling, and clothing adjustments need dynamic delivery to prevent pacing drag.",
+          "ending_quote_verified": true
+        }
+      ],
+      "central_question": "Can Amy master her dormant witch heritage to conceal her mate bond from Brandon while breaking Aurora's supernatural hold over her father's pack?",
+      "open_threads": [
+        "Aurora's hypnotic or magical enchantment over Alpha Devlin and Beta Ronnie.",
+        "Systemic bullying and extortion of lower-ranking she-wolves by unranked bullies in Silvermoon Pack.",
+        "Training Amy's latent witch abilities to mask her scent from Brandon before summer ends.",
+        "The eventual reunion and revelation of the truth between Amy's parents.",
+        "The foreshadowed presence of the mysterious Lycan King."
+      ],
+      "pacing_notes": "The story opens with extreme velocity and trauma in Chapter 1, executing a classic regression hook. However, chapters 6 through 8 downshift into low-stakes mall drama and dress shopping, diluting the urgent revenge setup. Momentum recovers nicely in Chapter 9 with the revelation of supernatural enthrallment, setting up high dramatic tension for the homecoming ball."
+    }
+  },
+  "usage": [
+    {
+      "step": "reader:opening",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 14547,
+      "output_tokens": 2175
+    },
+    {
+      "step": "judge",
+      "model": "gemini-3.6-flash",
+      "input_tokens": 18514,
+      "output_tokens": 1759
+    }
+  ]
+}
