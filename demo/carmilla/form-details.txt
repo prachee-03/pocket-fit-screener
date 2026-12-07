@@ -1,0 +1,57 @@
+NOVEL 1 OF 11 — Carmilla
+──────────────────────────────────────────────────────────────────────
+Copy each value into the matching box on the website form.
+──────────────────────────────────────────────────────────────────────
+
+1 · ABOUT THE NOVEL
+
+Title:
+Carmilla
+
+Platform / URL:
+Project Gutenberg — https://www.gutenberg.org/ebooks/10007 (by J. Sheridan Le Fanu)
+
+Sub-genre / tropes:
+Vampire, gothic romance, forbidden attraction, mysterious guest, slow-reveal horror
+
+Total chapters published:
+16 chapters + prologue (completed)
+
+Read count:
+Public-domain classic (1872); free to share — the sample included in this repo
+
+Basic story / synopsis:
+Laura lives with her father in a lonely castle in Styria. When a carriage overturns outside their gates, a beautiful, languid young woman named Carmilla is left in their care. The two girls grow intensely close, but Carmilla is secretive about her past, sleeps through the day and never prays, and a mysterious illness begins to spread among the young women of the district. As Laura weakens under strange night-time visitations, her father and a grieving General uncover who Carmilla really is.
+
+──────────────────────────────────────────────────────────────────────
+2 · OPENING CHAPTERS
+
+Load file:
+opening.txt   (Prologue + Chapters 1–6 · 13,299 words)
+
+──────────────────────────────────────────────────────────────────────
+3 · MIDDLE CHAPTERS
+
+Label box (type this):
+Chapters 7–10
+
+Load file:
+middle.txt   (Chapters 7–10 · 5,890 words)
+
+──────────────────────────────────────────────────────────────────────
+4 · LATE / ENDING CHAPTERS
+
+Label box (type this):
+Chapters 13–16
+
+Load file:
+late.txt   (Chapters 13–16 · 5,618 words)
+
+──────────────────────────────────────────────────────────────────────
+BACKGROUND (not for the form)
+
+Author: J. Sheridan Le Fanu
+Source: Project Gutenberg, Public-domain classic (1872); free to share — the sample included in this repo
+Downloaded: 2026-10-12, from the free chapters only. Author's notes (cover thanks, vote/comment requests, etc.) removed.
+Note: Public domain (Project Gutenberg eBook #10007). This is the only novel whose chapter text is included in the public repo; the others are summarised by their saved reports and source links.
+Last result: not screened yet

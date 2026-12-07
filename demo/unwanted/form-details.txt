@@ -1,0 +1,58 @@
+NOVEL 11 OF 11 — Unwanted
+──────────────────────────────────────────────────────────────────────
+Copy each value into the matching box on the website form.
+──────────────────────────────────────────────────────────────────────
+
+1 · ABOUT THE NOVEL
+
+Title:
+Unwanted
+
+Platform / URL:
+Wattpad — https://www.wattpad.com/story/98944821-unwanted (by MaliaReeds)
+
+Sub-genre / tropes:
+Werewolf, abuse survivor, fated mates, rogue on the run, slow burn
+
+Total chapters published:
+86 chapters + epilogue (completed)
+
+Read count:
+~14.7M reads; Wattpad Featured
+
+Basic story / synopsis:
+Malia Pierce, 19, is alone and constantly on the move, afraid her tormentors will find her. She is the daughter of the Phobos pack's Alpha, a man who despised her, abused her from the age of five, and sold her to a pack of sadistic men when she was fifteen. She has never been shown love and cannot trust. Orion Black, the 21-year-old Alpha of the Mountain Ridge pack, was raised to treat women with respect and has been searching for his mate since his first shift at sixteen. A slow burn, not an instant-love story.
+
+──────────────────────────────────────────────────────────────────────
+2 · OPENING CHAPTERS
+
+Load file:
+opening.txt   (Chapters 1–10 · 11,771 words)
+
+──────────────────────────────────────────────────────────────────────
+3 · MIDDLE CHAPTERS
+
+Label box (type this):
+Chapters 41–44
+
+Load file:
+middle.txt   (Chapters 41–44 · 5,459 words)
+
+──────────────────────────────────────────────────────────────────────
+4 · LATE / ENDING CHAPTERS
+
+Label box (type this):
+Chapter 83 + Chapters 85–86 + Epilogue
+
+Load file:
+late.txt   (Chapter 83 + Chapters 85–86 + Epilogue · 4,975 words)
+
+──────────────────────────────────────────────────────────────────────
+BACKGROUND (not for the form)
+
+Author: MaliaReeds
+Source: Wattpad, ~14.7M reads; Wattpad Featured
+Downloaded: 2026-10-12, from the free chapters only. Author's notes (cover thanks, vote/comment requests, etc.) removed.
+Note: Themes of child abuse and trauma throughout.
+Note: Chapter 46 (author-warned extreme abuse and torture) and Chapter 84 (author-warned mature scene) were deliberately left out of the middle and late samples.
+Last result: not screened yet

@@ -1,0 +1,56 @@
+NOVEL 10 OF 11 — Wystwood
+──────────────────────────────────────────────────────────────────────
+Copy each value into the matching box on the website form.
+──────────────────────────────────────────────────────────────────────
+
+1 · ABOUT THE NOVEL
+
+Title:
+Wystwood
+
+Platform / URL:
+Wattpad — https://www.wattpad.com/story/95462414-wystwood (by kaonnette)
+
+Sub-genre / tropes:
+Fae, faerie bargain, portal fantasy, hate to love, slow burn, mystery
+
+Total chapters published:
+92 chapters + prologue (completed)
+
+Read count:
+~0.5M reads; Wattpad Picks: Editors' Choice
+
+Basic story / synopsis:
+Many moons ago, a young woman struck a deal with the fae to save her lover's life. Years later, Adalyn is called upon to repay the debt and tumbles into a realm entirely apart from her own. Lost in a sinister fae city, she must learn to survive in a place where fates can be foretold, names are kept secret, and bandits can steal the beating heart from her chest.
+
+──────────────────────────────────────────────────────────────────────
+2 · OPENING CHAPTERS
+
+Load file:
+opening.txt   (Prologue + Chapters 1–10 · 13,046 words)
+
+──────────────────────────────────────────────────────────────────────
+3 · MIDDLE CHAPTERS
+
+Label box (type this):
+Chapters 45–48
+
+Load file:
+middle.txt   (Chapters 45–48 · 7,107 words)
+
+──────────────────────────────────────────────────────────────────────
+4 · LATE / ENDING CHAPTERS
+
+Label box (type this):
+Chapters 89–92
+
+Load file:
+late.txt   (Chapters 89–92 · 6,585 words)
+
+──────────────────────────────────────────────────────────────────────
+BACKGROUND (not for the form)
+
+Author: kaonnette
+Source: Wattpad, ~0.5M reads; Wattpad Picks: Editors' Choice
+Downloaded: 2026-10-12, from the free chapters only. Author's notes (cover thanks, vote/comment requests, etc.) removed.
+Last result: not screened yet

@@ -1,0 +1,18 @@
+ALL NOVELS — screening set (11 titles)
+──────────────────────────────────────────────────────────────────────
+Each folder in demo/ has form-details.txt (what to type) and the .txt files to load.
+
+#  Title                                 Platform  Sections                  Last result
+1  Carmilla                              Project Gutenbergopening + middle + late   not screened yet
+2  Rejecting the Alpha                   Wattpad   opening + middle + late   not screened yet
+3  The War God Alpha's Arranged Bride    GoodNovel opening                   HUMAN READ 73
+4  Shifted Fate                          GoodNovel opening                   KILL 48.5
+5  Alpha's Second Chance                 GoodNovel opening                   HUMAN READ 56.5
+6  The Luna Queen's Rebirth              GoodNovel opening                   HUMAN READ 72.5
+7  The Sickened Luna's Last Chance       GoodNovel opening                   not screened yet
+8  My Vampire Professor                  GoodNovel opening                   GREENLIGHT 75
+9  Dragon's Misplaced Mate ⚠             GoodNovel opening                   not screened yet
+10 Wystwood                              Wattpad   opening + middle + late   not screened yet
+11 Unwanted                              Wattpad   opening + middle + late   not screened yet
+
+⚠ = not for the live demo (explicit content). Still useful as a red-flag test.
