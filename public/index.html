@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pocket-fit Screener · Romantasy US</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Pocket-fit Screener</h1>
+      <p class="sub">AI agent that reads romantasy web novels and scores them for long-form audio</p>
+    </div>
+    <nav>
+      <button class="tab active" data-view="screen">Screen a novel</button>
+      <button class="tab" data-view="sheet">Scoring sheet</button>
+      <button class="tab" data-view="rubric">Rubric</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SCREEN -->
+    <section id="view-screen" class="view">
+      <form id="screen-form">
+        <div class="card">
+          <h2>1 · About the novel</h2>
+          <div class="grid2">
+            <label>Title *<input name="title" required placeholder="e.g. The Alpha's Rejected Mate" /></label>
+            <label>Platform / URL<input name="platform" placeholder="e.g. Webnovel — https://…" /></label>
+            <label>Sub-genre / tropes<input name="subgenre" placeholder="e.g. Werewolf, rejected mate, revenge" /></label>
+            <label>Total chapters published<input name="totalChapters" placeholder="e.g. 420" /></label>
+            <label>Read count <small>(stored only, never sent to the AI)</small><input name="readCount" placeholder="e.g. 31M reads" /></label>
+          </div>
+          <label>Basic story / synopsis
+            <textarea name="synopsis" rows="4" placeholder="Paste the blurb or describe the plot in a few lines."></textarea>
+          </label>
+        </div>
+
+        <div class="card">
+          <h2>2 · Opening chapters <span class="tag">first impression · required</span></h2>
+          <p class="hint">Paste chapters 1–10 (≈ first hour of listening). Keep chapter headings like "Chapter 1" so the agent can cite them.</p>
+          <textarea name="openingChapters" rows="10" required placeholder="Chapter 1 …"></textarea>
+          <input type="file" accept=".txt,.md" data-target="openingChapters" />
+        </div>
+
+        <div class="card">
+          <h2>3 · Middle chapters <span class="tag">retention · recommended</span></h2>
+          <p class="hint">A run of 3–5 consecutive chapters from the middle of the book. Tests whether the story still has an engine.</p>
+          <input name="middleLabel" placeholder="Which chapters? e.g. Chapters 150–154" />
+          <textarea name="middleChapters" rows="8" placeholder="Chapter 150 …"></textarea>
+          <input type="file" accept=".txt,.md" data-target="middleChapters" />
+        </div>
+
+        <div class="card">
+          <h2>4 · Late / ending chapters <span class="tag">end motivation · optional</span></h2>
+          <p class="hint">The latest or final free chapters. Tests whether big mysteries and payoffs are still open to keep listeners paying.</p>
+          <input name="endingLabel" placeholder="Which chapters? e.g. Chapters 300–303" />
+          <textarea name="endingChapters" rows="8" placeholder="Chapter 300 …"></textarea>
+          <input type="file" accept=".txt,.md" data-target="endingChapters" />
+        </div>
+
+        <div class="actions">
+          <span class="engine hint" id="engine"></span>
+          <button type="submit" id="submit-btn">Screen this novel</button>
+          <span id="word-count" class="hint"></span>
+        </div>
+      </form>
+
+      <div id="progress" class="card hidden"></div>
+      <div id="report"></div>
+    </section>
+
+    <!-- SHEET -->
+    <section id="view-sheet" class="view hidden">
+      <div class="card">
+        <div class="row-between">
+          <h2>Scoring sheet — all screened titles, ranked</h2>
+          <a class="btn" href="/api/scoring-sheet.csv">Download CSV</a>
+        </div>
+        <div id="sheet"></div>
+      </div>
+    </section>
+
+    <!-- RUBRIC -->
+    <section id="view-rubric" class="view hidden">
+      <div class="card" id="rubric"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
